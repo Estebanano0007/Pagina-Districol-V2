@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiero ser Corresponsal — Districol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    <style>
+        /* Estilos específicos para el formulario */
+        .form-label { font-weight: 600; color: var(--v2-verde-principal); font-size: 0.95rem; }
+        .form-control, .form-select {
+            border-radius: var(--radio-sm);
+            border: 1px solid rgba(13, 46, 35, 0.15);
+            padding: 0.8rem 1rem;
+            font-weight: 500;
+        }
+        .form-control:focus, .form-select:focus {
+            border-color: var(--v2-amarillo);
+            box-shadow: 0 0 0 4px rgba(234, 179, 8, 0.15);
+        }
+        .btn-check:checked + .btn-outline-verde {
+            background-color: var(--v2-verde-principal);
+            color: white;
+        }
+        .req-list li { margin-bottom: 0.8rem; display: flex; align-items: flex-start; gap: 10px; }
+        .req-list i { margin-top: 3px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg mt-4 container navbar-custom px-4 py-3">
+        <a class="navbar-brand logo-shimmer d-flex align-items-center" href="/">
+            <img src="/img/logo.png" alt="Districol" class="logo-districol">
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="bi bi-list text-verde fs-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Ecosistema</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Beneficios</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/faq">Preguntas</a></li>
+            </ul>
+            <a href="/dashboard" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
+                <i class="bi bi-box-arrow-in-right me-1"></i> Soy Corresponsal
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="container mt-5 pt-4 text-center fade-in-up">
+        <span class="badge bg-amarillo-suave text-verde px-3 py-2 rounded-pill fw-bold mb-3">
+            <i class="bi bi-shop me-1"></i> Oportunidad de Negocio
+        </span>
+        <h1 class="display-4 fw-bold text-verde mb-3 lh-sm">
+            ¡Haz crecer tu negocio con <span class="text-amarillo">Districol</span>!
+        </h1>
+        <p class="fs-5 text-muted-custom mb-5 mx-auto" style="max-width: 750px;">
+            Te brindamos acompañamiento permanente, soporte operativo y asesoría continua para ayudarte a fortalecer tu negocio, atraer más clientes y ampliar tus servicios. <strong>La vinculación es totalmente gratuita.</strong>
+        </p>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <section class="container mb-5 pb-5 fade-in-up">
+        <div class="row g-4 align-items-start">
+            
+            <!-- COLUMNA IZQUIERDA: REQUISITOS -->
+            <div class="col-lg-5">
+                <div class="bento-card p-4 p-lg-5 h-100">
+                    <h3 class="fw-bold text-verde mb-4"><i class="bi bi-clipboard-check me-2"></i>Requisitos Principales</h3>
+                    
+                    <ul class="list-unstyled req-list text-muted-custom">
+                        <li><i class="bi bi-check-circle-fill text-verde"></i> <span>Tener un establecimiento de comercio formalmente establecido.</span></li>
+                        <li><i class="bi bi-check-circle-fill text-verde"></i> <span>Contar con RUT y Cámara de Comercio vigentes.</span></li>
+                        <li><i class="bi bi-check-circle-fill text-verde"></i> <span>Estar ubicado a una distancia mínima de 100 metros de otros corresponsales de Bancolombia.</span></li>
+                        <li><i class="bi bi-check-circle-fill text-verde"></i> <span>Cumplir las condiciones internas de validación.</span></li>
+                    </ul>
+
+                    <hr class="my-4" style="border-color: rgba(13, 46, 35, 0.1);">
+
+                    <h5 class="fw-bold text-danger mb-3"><i class="bi bi-x-circle-fill me-2"></i>No se permiten:</h5>
+                    <div class="d-flex flex-wrap gap-2 mb-2">
+                        <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Licorerías</span>
+                        <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Prenderías</span>
+                        <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Salas de juegos (Casinos)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: FORMULARIO -->
+            <div class="col-lg-7">
+                <div class="bento-card p-4 p-lg-5 position-relative overflow-hidden">
+                    
+                    <!-- Contenedor del Formulario -->
+                    <div id="formContainer">
+                        <h3 class="fw-bold text-verde mb-4">Preinscripción</h3>
+                        <form id="formCorresponsal">
+                            <div class="row g-3">
+                                <!-- Nombre -->
+                                <div class="col-md-12">
+                                    <label class="form-label">1. Nombre completo</label>
+                                    <input type="text" class="form-control" required placeholder="Ej: Juan Pérez">
+                                </div>
+                                <!-- Celular -->
+                                <div class="col-md-6">
+                                    <label class="form-label">2. Número de celular o WhatsApp</label>
+                                    <input type="tel" class="form-control" required placeholder="Ej: 300 123 4567">
+                                </div>
+                                <!-- Ciudad -->
+                                <div class="col-md-6">
+                                    <label class="form-label">3. Ciudad o municipio del negocio</label>
+                                    <input type="text" class="form-control" required placeholder="Ej: Medellín">
+                                </div>
+                                
+                                <!-- Preguntas de Selección -->
+                                <div class="col-md-12 mt-4">
+                                    <label class="form-label d-block mb-2">4. ¿Actualmente cuentas con un establecimiento de comercio?</label>
+                                    <div class="d-flex gap-3">
+                                        <input type="radio" class="btn-check" name="establecimiento" id="est1" value="Si" required>
+                                        <label class="btn btn-outline-verde px-4 py-2" for="est1">Sí</label>
+                                        
+                                        <input type="radio" class="btn-check" name="establecimiento" id="est2" value="No">
+                                        <label class="btn btn-outline-verde px-4 py-2" for="est2">No</label>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-12 mt-4">
+                                    <label class="form-label d-block mb-2">5. ¿Tu establecimiento cuenta con Cámara de Comercio y RUT?</label>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <input type="radio" class="btn-check" name="documentos" id="doc1" value="Si" required>
+                                        <label class="btn btn-outline-verde px-4 py-2" for="doc1">Sí</label>
+                                        
+                                        <input type="radio" class="btn-check" name="documentos" id="doc2" value="No">
+                                        <label class="btn btn-outline-verde px-4 py-2" for="doc2">No</label>
+
+                                        <input type="radio" class="btn-check" name="documentos" id="doc3" value="En tramite">
+                                        <label class="btn btn-outline-verde px-4 py-2" for="doc3">Están en trámite</label>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-12 mt-4">
+                                    <label class="form-label d-block mb-2">6. ¿Has tenido un corresponsal bancario en tu establecimiento?</label>
+                                    <div class="d-flex gap-3">
+                                        <input type="radio" class="btn-check" name="experiencia" id="exp1" value="Si" required>
+                                        <label class="btn btn-outline-verde px-4 py-2" for="exp1">Sí</label>
+                                        
+                                        <input type="radio" class="btn-check" name="experiencia" id="exp2" value="No">
+                                        <label class="btn btn-outline-verde px-4 py-2" for="exp2">No</label>
+                                    </div>
+                                </div>
+
+                                <!-- Autorización de datos -->
+                                <div class="col-12 mt-4">
+                                    <div class="form-check p-3 bg-light rounded-3 border border-light">
+                                        <input class="form-check-input ms-0 me-2" type="checkbox" id="autorizacion" required>
+                                        <label class="form-check-label small text-muted-custom" for="autorizacion" style="line-height: 1.5;">
+                                            Autorizo el tratamiento de mis datos personales de acuerdo con la Política de Tratamiento de Datos Personales de Districol, para ser contactado y recibir información sobre el proceso de vinculación.
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Botón Submit -->
+                                <div class="col-12 mt-4 text-center">
+                                    <button type="submit" class="btn btn-v2-amarillo w-100 py-3 fs-5 fw-bold">
+                                        QUIERO SER CORRESPONSAL <i class="bi bi-arrow-right ms-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Mensaje de Éxito (Oculto por defecto) -->
+                    <div id="successMessage" class="d-none text-center py-5">
+                        <div class="bg-verde-suave rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 80px; height: 80px;">
+                            <i class="bi bi-check-lg text-verde fs-1"></i>
+                        </div>
+                        <h2 class="fw-bold text-verde mb-3">¡Gracias por querer ser parte de Districol!</h2>
+                        <p class="fs-5 text-muted-custom mb-4">
+                            Hemos recibido tu información correctamente.<br><br>
+                            Uno de nuestros asesores comerciales se pondrá en contacto contigo en el menor tiempo hábil posible para brindarte orientación y acompañarte en el proceso de vinculación.
+                        </p>
+                        <h4 class="fw-bold text-amarillo mb-4">¡En Districol queremos crecer contigo!</h4>
+                        
+                        <div class="alert alert-warning border-0 small text-start mt-4 mx-auto" style="max-width: 500px;" role="alert">
+                            <i class="bi bi-info-circle-fill me-2"></i>
+                            <strong>Nota:</strong> El diligenciamiento del formulario constituye una manifestación de interés y no garantiza la aprobación o apertura del corresponsal bancario. La vinculación estará sujeta a las validaciones y condiciones establecidas por Districol y Bancolombia.
+                        </div>
+                        
+                        <a href="/" class="btn btn-outline-verde mt-4">Volver al inicio</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4">
+        <div class="container mt-4">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-2">distri<span class="text-amarillo">col</span></h3>
+                    <p class="small opacity-75">Servicios financieros más cerca de ti. Llevamos el ecosistema bancario a tu negocio de forma simple y segura.</p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3 text-amarillo">Enlaces</h6>
+                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
+                        <li><a href="/" class="text-decoration-none text-white opacity-75">Inicio</a></li>
+                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Módulos</a></li>
+                        <li><a href="/faq" class="text-decoration-none text-white opacity-75">Preguntas</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
+                    <h6 class="fw-bold mb-3 text-amarillo">Información</h6>
+                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
+                        <li><a href="#" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
+                        <li><a href="#" class="text-decoration-none text-white opacity-75">Términos y condiciones</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h6 class="fw-bold mb-3 text-amarillo">Contacto</h6>
+                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> (604) 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/effects.js"></script>
+
+    <!-- Script para manejar el envío del formulario -->
+    <script>
+        document.getElementById('formCorresponsal').addEventListener('submit', function(e) {
+            e.preventDefault(); // Evita que la página se recargue
+            
+            // Aquí iría la lógica para enviar los datos a un backend en el futuro.
+            // Por ahora, solo ocultamos el formulario y mostramos el mensaje de éxito.
+            
+            const formContainer = document.getElementById('formContainer');
+            const successMessage = document.getElementById('successMessage');
+            
+            // Efecto de transición
+            formContainer.style.opacity = '0';
+            setTimeout(() => {
+                formContainer.classList.add('d-none');
+                successMessage.classList.remove('d-none');
+                successMessage.style.opacity = '0';
+                
+                // Forzar reflow para que la transición funcione
+                void successMessage.offsetWidth; 
+                
+                successMessage.style.transition = 'opacity 0.5s ease';
+                successMessage.style.opacity = '1';
+                
+                // Hacer scroll hacia arriba para ver el mensaje
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 300);
+        });
+    </script>
+</body>
+</html>

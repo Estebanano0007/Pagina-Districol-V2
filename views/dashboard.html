@@ -217,9 +217,10 @@
                 <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Beneficios</a></li>
                 <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/faq">Preguntas</a></li>
             </ul>
-            <a href="/" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
+            <!-- Recuerda cambiar el botón del navbar en dashboard.html también: -->
+              <a href="/" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
                 <i class="bi bi-house-door me-1"></i> Volver al Inicio
-            </a>
+              </a>
         </div>
     </nav>
 
@@ -244,6 +245,21 @@
 
         <!-- GRILLA DE APLICACIONES -->
         <div class="row g-4 justify-content-center" id="appGrid">
+
+                        <!-- 0. ABC DEL CORRESPONSAL (NUEVO Y DESTACADO) -->
+            <div class="col-md-6 col-lg-4 app-item" data-name="abc corresponsal ayuda guia manual">
+                <a href="/abc" class="app-card" style="border: 2px solid var(--v2-amarillo); background: linear-gradient(180deg, #ffffff 0%, #fffdf5 100%);">
+                    <span class="status-badge status-active" style="background: var(--v2-verde-principal); color: white;">Nuevo</span>
+                    <div class="app-icon icon-yellow">
+                        <i class="bi bi-book"></i>
+                    </div>
+                    <h4 class="app-title">ABC del Corresponsal</h4>
+                    <p class="app-desc">Tu guía completa. Encuentra respuestas sobre equipos, operación, comprobantes, seguridad y más.</p>
+                    <div class="app-action">
+                        Consultar guía <i class="bi bi-arrow-right"></i>
+                    </div>
+                </a>
+            </div>
             
             <!-- 1. Cierre Diario -->
             <div class="col-md-6 col-lg-4 app-item" data-name="cierre diario">

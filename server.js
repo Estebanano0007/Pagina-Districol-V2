@@ -3,7 +3,6 @@ const path = require('path');
 const app = express();
 const PORT = process.env.PORT || 4000; 
 
-
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.get('/', (req, res) => {
@@ -14,9 +13,19 @@ app.get('/dashboard', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'dashboard.html'));
 });
 
-// 👇 NUEVA RUTA PARA FAQ
+// RUTA PARA FAQ
 app.get('/faq', (req, res) => {
     res.sendFile(path.join(__dirname, 'views', 'faq.html'));
+});
+
+// RUTA PARA EL ABC DEL CORRESPONSAL
+app.get('/abc', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'abc.html'));
+});
+
+//RUTA PARA VINCULACIÓN (QUIERO SER CORRESPONSAL)
+app.get('/vinculacion', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'vinculacion.html'));
 });
 
 app.get('/api/usuario', (req, res) => {
@@ -24,5 +33,5 @@ app.get('/api/usuario', (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`?? Districol V2 (Revolucionaria) corriendo en http://localhost:${PORT}`);
+    console.log(`🚀 Districol V2 (Revolucionaria) corriendo en http://localhost:${PORT}`);
 });
