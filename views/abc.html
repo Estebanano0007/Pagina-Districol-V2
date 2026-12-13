@@ -252,7 +252,7 @@
                     </div>
 
                     <!-- 3. COMPROBANTES Y SOPORTES -->
-                    <div class="accordion-item faq-item" data-category="operacion">
+                                        <div class="accordion-item faq-item" data-category="operacion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc10">
                                 <span class="faq-icon"><i class="bi bi-printer"></i></span>
@@ -261,7 +261,18 @@
                         </h2>
                         <div id="abc10" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p class="mb-0">Verifica el estado de la transacción y consulta el procedimiento de recuperación de comprobantes de la plataforma utilizada. Si no encuentras el soporte, reporta la novedad.</p>
+                                <p class="mb-3">Verifica el estado de la transacción y consulta el procedimiento de recuperación de comprobantes de la plataforma utilizada. Si no encuentras el soporte, reporta la novedad.</p>
+                                
+                                <!-- ALERTA DESTACADA -->
+                                <div class="alert alert-danger d-flex align-items-center border-0 shadow-sm mb-0" role="alert" style="background-color: #fee2e2; color: #991b1b;">
+                                    <i class="bi bi-exclamation-octagon-fill fs-4 me-3 text-danger"></i>
+                                    <div>
+                                        <strong style="font-size: 1.05rem;">¡Atención!</strong> <br>
+                                        Sin comprobante no se entrega ni se recibe dinero.
+                                    </div>
+                                </div>
+                                <!-- FIN ALERTA -->
+                                
                             </div>
                         </div>
                     </div>
@@ -295,7 +306,7 @@
                     </div>
 
                     <!-- 4. GESTIÓN Y CIERRES -->
-                    <div class="accordion-item faq-item" data-category="gestion">
+                                        <div class="accordion-item faq-item" data-category="gestion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc13">
                                 <span class="faq-icon"><i class="bi bi-arrow-left-right"></i></span>
@@ -304,18 +315,94 @@
                         </h2>
                         <div id="abc13" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p class="mb-3">En tu corresponsal puedes realizar las siguientes operaciones:</p>
-                                <div class="d-flex flex-wrap gap-2">
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-cash-coin text-verde me-1"></i> Retiros</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-piggy-bank text-verde me-1"></i> Depósito ahorro</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-bank text-verde me-1"></i> Depósito corriente</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-receipt text-verde me-1"></i> Recaudo</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-phone text-verde me-1"></i> Transacciones Nequi</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-send text-verde me-1"></i> Transferencias</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-wallet2 text-verde me-1"></i> Pago en Efectivo</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-search text-verde me-1"></i> Consultas de saldo</span>
-                                    <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-key text-verde me-1"></i> Cambios de clave</span>
+                                <p class="mb-4 fs-6">En tu corresponsal puedes realizar las siguientes operaciones:</p>
+                                
+                                <!-- NUEVA GRILLA DE TRANSACCIONES -->
+                                <div class="row g-3">
+                                    <!-- Retiros -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-cash-coin fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Retiros</span>
+                                        </div>
+                                    </div>
+                                    <!-- Depósito ahorro -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-piggy-bank fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Depósito ahorro</span>
+                                        </div>
+                                    </div>
+                                    <!-- Depósito corriente -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-bank fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Depósito corriente</span>
+                                        </div>
+                                    </div>
+                                    <!-- Recaudo -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-receipt fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Recaudo</span>
+                                        </div>
+                                    </div>
+                                    <!-- Transacciones Nequi -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-phone fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Transacciones Nequi</span>
+                                        </div>
+                                    </div>
+                                    <!-- Transferencias -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-send fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Transferencias</span>
+                                        </div>
+                                    </div>
+                                    <!-- Pago en Efectivo -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-wallet2 fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Pago en Efectivo</span>
+                                        </div>
+                                    </div>
+                                    <!-- Consultas de saldo -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-search fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Consultas de saldo</span>
+                                        </div>
+                                    </div>
+                                    <!-- Cambios de clave -->
+                                    <div class="col-12 col-sm-6 col-md-4">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                            <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
+                                                <i class="bi bi-key fs-4"></i>
+                                            </div>
+                                            <span class="fw-bold text-verde" style="font-size: 1.05rem;">Cambios de clave</span>
+                                        </div>
+                                    </div>
                                 </div>
+                                <!-- FIN DE LA GRILLA -->
+                                
                             </div>
                         </div>
                     </div>
@@ -363,7 +450,7 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item faq-item" data-category="gestion">
+                                        <div class="accordion-item faq-item" data-category="gestion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc15">
                                 <span class="faq-icon"><i class="bi bi-arrow-repeat"></i></span>
@@ -372,17 +459,78 @@
                         </h2>
                         <div id="abc15" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p>La compensación es el proceso de llevar el efectivo a una sucursal física Bancolombia, corresponsal robusto o cajero multifuncional para liberar cupo y seguir operando. También puedes hacer compensación a cero por medio de la App.</p>
-                                <p class="mb-2"><strong>Al realizarla, debes indicar claramente la palabra "compensación" y la información según el medio:</strong></p>
-                                <ul class="mb-3">
-                                    <li><strong>Por la APP:</strong> Número de convenio <strong>4663</strong> + Código del punto.</li>
-                                    <li><strong>Corresponsal robusto / Cajero:</strong> Número de convenio <strong>76477</strong> + Código del punto.</li>
-                                    <li><strong>Sucursal física:</strong> Informar que es una "compensación".</li>
+                                
+                                <!-- DEFINICIÓN -->
+                                <div class="p-3 mb-4 rounded-3" style="background-color: var(--v2-verde-suave); border-left: 4px solid var(--v2-verde-principal);">
+                                    <p class="mb-0 fw-semibold text-verde" style="font-size: 1.05rem;">
+                                        La compensación es el proceso mediante el cual se entrega el efectivo en un canal autorizado, con el propósito de liberar cupo y garantizar la continuidad de la operación del corresponsal bancario.
+                                    </p>
+                                </div>
+
+                                <!-- CANALES AUTORIZADOS -->
+                                <h6 class="fw-bold text-verde mb-3"><i class="bi bi-check2-circle me-2"></i>Canales autorizados para compensar</h6>
+                                <ul class="list-unstyled text-muted-custom mb-4" style="line-height: 1.8;">
+                                    <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> Sucursales físicas de Bancolombia.</li>
+                                    <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> Corresponsales robustos.</li>
+                                    <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> Cajeros multifuncionales.</li>
+                                    <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> App Bancolombia.</li>
+                                    <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> Sucursal Virtual Bancolombia.</li>
                                 </ul>
+
+                                <h6 class="fw-bold text-verde mb-3"><i class="bi bi-info-circle me-2"></i>Instrucciones según el canal</h6>
+                                
+                                <!-- GRILLA DE INSTRUCCIONES -->
+                                <div class="row g-3 mb-4">
+                                    <!-- App Bancolombia -->
+                                    <div class="col-md-4">
+                                        <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
+                                            <div class="d-flex align-items-center mb-2">
+                                                <i class="bi bi-phone text-verde fs-5 me-2"></i>
+                                                <span class="fw-bold text-verde">App Bancolombia</span>
+                                            </div>
+                                            <ul class="list-unstyled small text-muted-custom mb-0">
+                                                <li class="mb-1"><strong>Convenio:</strong> 4663</li>
+                                                <li><strong>Referencia:</strong> Código del punto donde quedará aplicada la compensación.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Corresponsal / Cajero -->
+                                    <div class="col-md-4">
+                                        <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
+                                            <div class="d-flex align-items-center mb-2">
+                                                <i class="bi bi-bank text-verde fs-5 me-2"></i>
+                                                <span class="fw-bold text-verde">Corresponsal / Cajero</span>
+                                            </div>
+                                            <ul class="list-unstyled small text-muted-custom mb-0">
+                                                <li class="mb-1"><strong>Convenio:</strong> 76477</li>
+                                                <li><strong>Referencia:</strong> Código del punto donde quedará aplicada la compensación.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <!-- Sucursal Física -->
+                                    <div class="col-md-4">
+                                        <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
+                                            <div class="d-flex align-items-center mb-2">
+                                                <i class="bi bi-building text-verde fs-5 me-2"></i>
+                                                <span class="fw-bold text-verde">Sucursal Física</span>
+                                            </div>
+                                            <ul class="list-unstyled small text-muted-custom mb-0">
+                                                <li class="mb-1">Informar claramente que va a realizar una <strong>"compensación"</strong>.</li>
+                                                <li>El banco validará el nombre del corresponsal a través del código del punto.</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- FIN GRILLA -->
+
+                                <!-- NOTA ADICIONAL (Mantenemos la alerta anterior) -->
                                 <div class="alert alert-warning border-0 small mb-0 mt-3" role="alert">
                                     <i class="bi bi-exclamation-triangle-fill me-2"></i>
-                                    <strong>Nota adicional:</strong> El proceso también se puede realizar con el código de barras (solicitado al WhatsApp 3112281819). Una vez al mes se debe cargar la compensación a cero en <a href="https://www.districol.net/Compensaciones/prj/Cargacompesaciones.aspx" target="_blank">este enlace</a>.
+                                    <strong>Nota adicional:</strong> El proceso también se puede realizar con el código de barras (solicitado al WhatsApp 3112281819). Una vez al mes se debe cargar la compensación a cero en <a href="https://www.districol.net/Compensaciones/prj/Cargacompesaciones.aspx" target="_blank" class="fw-bold text-verde">este enlace</a>.
                                 </div>
+                                
                             </div>
                         </div>
                     </div>
@@ -391,18 +539,18 @@
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc16">
                                 <span class="faq-icon"><i class="bi bi-wallet2"></i></span>
-                                ¿Cómo consulto el pago de mis comisiones?
+                                ¿Cómo consulto el pago de mis ganancias del corresponsal?
                             </button>
                         </h2>
                         <div id="abc16" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p class="mb-0">Ingresa al portal de comisiones (<a href="https://www.districol.net/corresponsales/prj/loginpago.aspx" target="_blank">Enlace aquí</a>) con el código único del CB y el correo registrado. El pago se realiza mes vencido (del 10 al último día del mes) por transacciones exitosas del mes anterior.</p>
+                                <p class="mb-0">Ingresa al portal de ganancias del corresponsal (<a href="https://www.districol.net/corresponsales/prj/loginpago.aspx" target="_blank">Enlace aquí</a>) con el código único del CB y el correo registrado. El pago se realiza mes vencido (del 10 al último día del mes) por transacciones exitosas del mes anterior.</p>
                             </div>
                         </div>
                     </div>
 
                     <!-- 5. SOLICITUDES Y SERVICIO AL CLIENTE -->
-                    <div class="accordion-item faq-item" data-category="servicio">
+                                            <div class="accordion-item faq-item" data-category="servicio">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc17">
                                 <span class="faq-icon"><i class="bi bi-question-circle"></i></span>
@@ -417,8 +565,18 @@
                                 <p><strong>¿Qué debo incluir para facilitar la atención?</strong><br>
                                 Indica el código y nombre del punto, describe claramente lo que necesitas y adjunta los soportes pertinentes. Incluye un contacto actualizado y el número de caso si ya existe.</p>
                                 
-                                <p><strong>¿Cómo consulto el avance o qué hago si no ha sido resuelta?</strong><br>
+                                <p class="mb-0"><strong>¿Cómo consulto el avance o qué hago si no ha sido resuelta?</strong><br>
                                 Utiliza el número de caso por el canal en que fue registrada. Si no hay solución, solicita seguimiento sobre el caso existente e informa si cambió la situación o su impacto en la operación. Utiliza la ruta de escalamiento que Districol comunique.</p>
+
+                                <!-- NUEVA INDICACIÓN SUTIL -->
+                                <div class="mt-4 pt-3 border-top">
+                                    <p class="mb-0 text-muted-custom" style="font-size: 0.95rem; line-height: 1.6;">
+                                        <i class="bi text-verde me-2 fs-5 align-middle"></i>
+                                        <strong class="text-verde">Acompañamiento directo:</strong> Recuerda que siempre cuentas con el respaldo y la comunicación directa del <strong>gestor que realizó la apertura de tu Corresponsal Bancario</strong>.
+                                    </p>
+                                </div>
+                                <!-- FIN DE LA INDICACIÓN -->
+                                
                             </div>
                         </div>
                     </div>
@@ -494,7 +652,7 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item faq-item" data-category="datos">
+                                       <div class="accordion-item faq-item" data-category="datos">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc20">
                                 <span class="faq-icon"><i class="bi bi-pause-circle"></i></span>
@@ -503,7 +661,14 @@
                         </h2>
                         <div id="abc20" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p class="mb-0">Comunícate con tu gestor para recibir orientación sobre el trámite, los compromisos pendientes y las instrucciones de manejo o devolución de equipos que correspondan.</p>
+                                <p class="mb-3">Comunícate con tu gestor para recibir orientación sobre el trámite, los compromisos pendientes y las instrucciones de manejo o devolución de equipos que correspondan.</p>
+                                
+                                <p class="fw-bold text-verde mb-2"><i class="bi bi-exclamation-circle me-1"></i> Para reportar la inactividad, ten en cuenta:</p>
+                                <ol class="mb-0 text-muted-custom" style="line-height: 1.8;">
+                                    <li>Reporta la inactividad a través de la <strong>línea de atención correspondiente</strong>.</li>
+                                    <li>Posteriormente, comparte a Districol el <strong>número de radicado generado</strong>.</li>
+                                    <li>Valida el contenido con la <strong>información previamente enviada</strong>.</li>
+                                </ol>
                             </div>
                         </div>
                     </div>
@@ -530,7 +695,7 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item faq-item" data-category="seguridad">
+                                        <div class="accordion-item faq-item" data-category="seguridad">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc22">
                                 <span class="faq-icon"><i class="bi bi-exclamation-octagon"></i></span>
@@ -541,8 +706,8 @@
                             <div class="accordion-body faq-body">
                                 <ul class="mb-0">
                                     <li class="mb-2"><strong>Fraccionamiento:</strong> División de una transacción en varios movimientos sin justificación.</li>
-                                    <li class="mb-2"><strong>Compensar en corresponsales no autorizados:</strong> Realizar compensaciones uno a uno o autocompensación.</li>
-                                    <li class="mb-2"><strong>Cobro de comisiones:</strong> Cobrar al cliente por realizar cualquier transacción o incentivar propina.</li>
+                                    <li class="mb-2"><strong>Compensaciones no autorizadas:</strong> Realizar compensaciones en Corresponsales Uno a Uno o mediante autocompensación.</li>
+                                    <li class="mb-2"><strong>Cobro de ganancias del corresponsal:</strong> Cobrar al cliente por realizar cualquier transacción o incentivar propina.</li>
                                     <li class="mb-2"><strong>Incumplimiento de exclusividad:</strong> Tener entes recaudadores diferentes al de Bancolombia.</li>
                                     <li class="mb-2"><strong>Cambios de dirección no autorizados:</strong> Trasladarse sin aprobación del banco.</li>
                                     <li class="mb-2"><strong>Operación fuera de horario:</strong> Operar por fuera del horario establecido y autorizado.</li>
