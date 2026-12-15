@@ -9,6 +9,42 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
     <link rel="stylesheet" href="/css/styles.css">
     <style>
+        /* ==== FONDO BASE PREMIUM CON COLORES DEL LOGO ==== */
+        body {
+            background-color: #ffffff;
+            background-image:
+                radial-gradient(rgba(13, 46, 35, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at 10% 5%, rgba(26, 74, 56, 0.10) 0%, transparent 35%),
+                radial-gradient(circle at 90% 8%, rgba(234, 179, 8, 0.13) 0%, transparent 32%),
+                radial-gradient(circle at 85% 55%, rgba(26, 74, 56, 0.07) 0%, transparent 40%),
+                radial-gradient(circle at 8% 78%, rgba(234, 179, 8, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 50% 100%, rgba(26, 74, 56, 0.08) 0%, transparent 45%);
+            background-size: 26px 26px, auto, auto, auto, auto, auto;
+            background-attachment: fixed;
+        }
+
+        /* Manchas decorativas difuminadas */
+        .bg-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.55;
+        }
+
+        .seccion-decorada {
+            position: relative;
+        }
+        .seccion-decorada > .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .bento-card, .aliados-glass {
+            background: linear-gradient(180deg, #ffffff 0%, #fbfdf9 100%);
+        }
+
         /* Estilos específicos para el formulario */
         .form-label { font-weight: 600; color: var(--v2-verde-principal); font-size: 0.95rem; }
         .form-control, .form-select {
@@ -41,33 +77,40 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Ecosistema</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Beneficios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/faq">Preguntas</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde active" href="/vinculacion">Quiero ser corresponsal</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/dashboard">Soy Corresponsal</a></li>
             </ul>
-            <a href="/dashboard" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
-                <i class="bi bi-box-arrow-in-right me-1"></i> Soy Corresponsal
+            <a href="/dashboard" class="btn btn-v2 py-2 px-4 mt-3 mt-lg-0 btn-glow">
+                Soy Corresponsal <i class="bi bi-arrow-right ms-1"></i>
             </a>
         </div>
     </nav>
 
     <!-- HERO -->
-    <section class="container mt-5 pt-4 text-center fade-in-up">
-        <span class="badge bg-amarillo-suave text-verde px-3 py-2 rounded-pill fw-bold mb-3">
-            <i class="bi bi-shop me-1"></i> Oportunidad de Negocio
-        </span>
-        <h1 class="display-4 fw-bold text-verde mb-3 lh-sm">
-            ¡Haz crecer tu negocio con <span class="text-amarillo">Districol</span>!
-        </h1>
-        <p class="fs-5 text-muted-custom mb-5 mx-auto" style="max-width: 750px;">
-            Te brindamos acompañamiento permanente, soporte operativo y asesoría continua para ayudarte a fortalecer tu negocio, atraer más clientes y ampliar tus servicios. <strong>La vinculación es totalmente gratuita.</strong>
-        </p>
+    <section class="container mt-5 pt-4 text-center fade-in-up seccion-decorada">
+        <div class="bg-blob" style="width: 380px; height: 380px; background: rgba(26, 74, 56, 0.14); top: -80px; left: -140px;"></div>
+        <div class="bg-blob" style="width: 300px; height: 300px; background: rgba(234, 179, 8, 0.18); top: 40px; right: -100px;"></div>
+
+        <div class="position-relative" style="z-index: 1;">
+            <span class="badge bg-amarillo-suave text-verde px-3 py-2 rounded-pill fw-bold mb-3">
+                <i class="bi bi-shop me-1"></i> Oportunidad de Negocio
+            </span>
+            <h1 class="display-4 fw-bold text-verde mb-3 lh-sm">
+                ¡Haz crecer tu negocio con <span class="text-amarillo">Districol</span>!
+            </h1>
+            <p class="fs-5 text-muted-custom mb-5 mx-auto" style="max-width: 750px;">
+                Te brindamos acompañamiento permanente, soporte operativo y asesoría continua para ayudarte a fortalecer tu negocio, atraer más clientes y ampliar tus servicios. <strong>La vinculación es totalmente gratuita.</strong>
+            </p>
+        </div>
     </section>
 
     <!-- CONTENIDO PRINCIPAL -->
-    <section class="container mb-5 pb-5 fade-in-up">
-        <div class="row g-4 align-items-start">
+    <section class="container mb-5 pb-5 fade-in-up seccion-decorada">
+        <div class="bg-blob" style="width: 320px; height: 320px; background: rgba(234, 179, 8, 0.14); bottom: -80px; left: -120px;"></div>
+        <div class="bg-blob" style="width: 360px; height: 360px; background: rgba(26, 74, 56, 0.10); top: -60px; right: -140px;"></div>
+
+        <div class="row g-4 align-items-start position-relative" style="z-index: 1;">
             
             <!-- COLUMNA IZQUIERDA: REQUISITOS -->
             <div class="col-lg-5">
@@ -85,7 +128,6 @@
 
                     <h5 class="fw-bold text-danger mb-3"><i class="bi bi-x-circle-fill me-2"></i>No se permiten:</h5>
                     <div class="d-flex flex-wrap gap-2 mb-2">
-                        <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Licorerías</span>
                         <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Prenderías</span>
                         <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Salas de juegos (Casinos)</span>
                     </div>
@@ -210,9 +252,9 @@
                 <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
                     <h6 class="fw-bold mb-3 text-amarillo">Enlaces</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
-                        <li><a href="/" class="text-decoration-none text-white opacity-75">Inicio</a></li>
-                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Módulos</a></li>
-                        <li><a href="/faq" class="text-decoration-none text-white opacity-75">Preguntas</a></li>
+                        <li><a href="/" class="text-decoration-none text-white opacity-75">Nosotros</a></li>
+                        <li><a href="/vinculacion" class="text-decoration-none text-white opacity-75">Quiero ser corresponsal</a></li>
+                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Soy Corresponsal</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
@@ -234,6 +276,15 @@
         </div>
     </footer>
 
+    <!-- 👇 BOTÓN FLOTANTE DE WHATSAPP (Agregado aquí) -->
+    <a href="https://wa.me/573112281819?text=Hola,%20quiero%20informaci%C3%B3n%20para%20ser%20corresponsal%20de%20Districol"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i>
+        <span class="whatsapp-tooltip">¿Necesitas ayuda?</span>
+    </a>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="/js/effects.js"></script>
 
@@ -241,9 +292,6 @@
     <script>
         document.getElementById('formCorresponsal').addEventListener('submit', function(e) {
             e.preventDefault(); // Evita que la página se recargue
-            
-            // Aquí iría la lógica para enviar los datos a un backend en el futuro.
-            // Por ahora, solo ocultamos el formulario y mostramos el mensaje de éxito.
             
             const formContainer = document.getElementById('formContainer');
             const successMessage = document.getElementById('successMessage');

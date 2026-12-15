@@ -10,9 +10,17 @@
     <link rel="stylesheet" href="/css/styles.css">
     
     <style>
+        /* ==== FONDO PREMIUM CON COLORES DEL LOGO ==== */
         body {
-            background-color: #f8fafc;
-            background-image: radial-gradient(circle at 50% 0%, rgba(26, 74, 56, 0.04) 0%, transparent 50%);
+            background-color: #ffffff;
+            background-image:
+                radial-gradient(rgba(13, 46, 35, 0.04) 1px, transparent 1px),
+                radial-gradient(circle at 10% 5%, rgba(26, 74, 56, 0.08) 0%, transparent 35%),
+                radial-gradient(circle at 90% 8%, rgba(234, 179, 8, 0.10) 0%, transparent 32%),
+                radial-gradient(circle at 85% 60%, rgba(26, 74, 56, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 10% 85%, rgba(234, 179, 8, 0.07) 0%, transparent 40%);
+            background-size: 26px 26px, auto, auto, auto, auto;
+            background-attachment: fixed;
             min-height: 100vh;
         }
 
@@ -212,15 +220,13 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Ecosistema</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Beneficios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/faq">Preguntas</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/vinculacion">Quiero ser corresponsal</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde active" href="/dashboard">Soy Corresponsal</a></li>
             </ul>
-            <!-- Recuerda cambiar el botón del navbar en dashboard.html también: -->
-              <a href="/" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
+            <a href="/" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
                 <i class="bi bi-house-door me-1"></i> Volver al Inicio
-              </a>
+            </a>
         </div>
     </nav>
 
@@ -246,10 +252,9 @@
         <!-- GRILLA DE APLICACIONES -->
         <div class="row g-4 justify-content-center" id="appGrid">
 
-                        <!-- 0. ABC DEL CORRESPONSAL (NUEVO Y DESTACADO) -->
+            <!-- 0. ABC DEL CORRESPONSAL -->
             <div class="col-md-6 col-lg-4 app-item" data-name="abc corresponsal ayuda guia manual">
-                <a href="/abc" class="app-card" style="border: 2px solid var(--v2-amarillo); background: linear-gradient(180deg, #ffffff 0%, #fffdf5 100%);">
-                    <span class="status-badge status-active" style="background: var(--v2-verde-principal); color: white;">Nuevo</span>
+                <a href="/abc" class="app-card">
                     <div class="app-icon icon-yellow">
                         <i class="bi bi-book"></i>
                     </div>
@@ -312,7 +317,9 @@
                     </div>
                     <h4 class="app-title">Capacitación</h4>
                     <p class="app-desc">Accede a videos, tutoriales y guías para sacar el máximo provecho a tu punto de venta.</p>
-                    
+                    <div class="app-action">
+                        Iniciar sesión <i class="bi bi-arrow-right"></i>
+                    </div>
                 </a>
             </div>
 
@@ -356,8 +363,8 @@
 
     </div>
 
-    <!-- 👇 BOTÓN FLOTANTE DE WHATSAPP (Añadido aquí) -->
-    <a href="https://wa.me/573001234567?text=Hola,%20necesito%20ayuda%20con%20los%20módulos%20de%20Districol"
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/573112281819?text=Hola,%20necesito%20ayuda%20con%20los%20módulos%20de%20Districol"
        class="whatsapp-float"
        target="_blank"
        rel="noopener noreferrer">
