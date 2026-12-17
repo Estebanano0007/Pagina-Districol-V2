@@ -14,9 +14,7 @@
         body {
             background-color: #ffffff;
             background-image:
-                /* Patrón de puntitos muy sutil */
                 radial-gradient(rgba(13, 46, 35, 0.05) 1px, transparent 1px),
-                /* Luces verdes y doradas del logo */
                 radial-gradient(circle at 10% 5%, rgba(26, 74, 56, 0.10) 0%, transparent 35%),
                 radial-gradient(circle at 90% 8%, rgba(234, 179, 8, 0.13) 0%, transparent 32%),
                 radial-gradient(circle at 85% 55%, rgba(26, 74, 56, 0.07) 0%, transparent 40%),
@@ -69,13 +67,20 @@
             justify-content: center;
             font-size: 1.25rem;
         }
+
+        /* Ajuste de encuadre para fotos reales */
+        .foto-real-cover {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 25%;
+        }
     </style>
 </head>
 <body>
 
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg mt-4 container navbar-custom px-4 py-3">
-        <!-- Logo actualizado -->
         <a class="navbar-brand logo-shimmer d-flex align-items-center" href="/">
             <img src="/img/logo.png" alt="Districol" class="logo-districol">
         </a>
@@ -85,12 +90,10 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
-                <!-- Todos con el mismo estilo de link -->
                 <li class="nav-item"><a class="nav-link nav-link-custom text-verde active" href="/">Nosotros</a></li>
                 <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/vinculacion">Quiero ser corresponsal</a></li>
                 <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/dashboard">Soy Corresponsal</a></li>
             </ul>
-            <!-- Botón bonito conservado -->
             <a href="/dashboard" class="btn btn-v2 py-2 px-4 mt-3 mt-lg-0 btn-glow">
                 Soy Corresponsal <i class="bi bi-arrow-right ms-1"></i>
             </a>
@@ -99,7 +102,6 @@
 
     <!-- Hero Bento -->
     <section class="container mt-5 pt-3 mb-5 fade-in-up seccion-decorada">
-        <!-- Manchas decorativas del hero -->
         <div class="bg-blob" style="width: 380px; height: 380px; background: rgba(26, 74, 56, 0.14); top: -60px; left: -140px;"></div>
         <div class="bg-blob" style="width: 300px; height: 300px; background: rgba(234, 179, 8, 0.18); top: 40px; right: -100px;"></div>
 
@@ -107,10 +109,10 @@
             <div class="bento-item-1 bento-card p-5 d-flex flex-column justify-content-center">
                 
                 <h1 class="display-5 fw-bold text-verde lh-sm mb-4">
-                    Conectamos tu negocio con el futuro financiero.
+                    Impulsamos la inclusión económica y el desarrollo sostenible en Colombia.
                 </h1>
                 <p class="fs-5 text-muted-custom mb-4">
-                    No somos solo un punto de pago. Somos el puente digital y físico que impulsa la inclusión financiera en Colombia, de forma simple y segura.
+                    Ampliando el acceso a servicios financieros y oportunidades comerciales a través de una red sólida de comercios aliados que generan valor para sus comunidades, nuestros socios estratégicos y la organización.
                 </p>
                 <div class="d-flex gap-3 flex-wrap">
                     <a href="/vinculacion" class="btn btn-v2-amarillo">Quiero ser corresponsal</a>
@@ -118,17 +120,16 @@
             </div>
 
             <div class="bento-item-2 bento-card p-0 overflow-hidden position-relative img-hover-zoom">
-                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=800&auto=format&fit=crop" class="w-100 h-100 object-fit-cover" alt="Comercio">
-                <div class="position-absolute bottom-0 start-0 p-4 w-100" style="background: linear-gradient(transparent, rgba(255,255,255,0.9));">
-                    <h4 class="fw-bold text-verde mb-1">+5.000 Puntos</h4>
-                    <p class="small text-muted-custom fw-semibold mb-0">Conectados en tiempo real</p>
+                <img src="/img/foto-comercio.jpeg" class="foto-real-cover" alt="Comercio aliado Districol">
+                <div class="position-absolute bottom-0 start-0 p-4 w-100" style="background: linear-gradient(transparent, rgba(255,255,255,0.92));">
+                    <h4 class="fw-bold text-verde mb-1">Comercio Real</h4>
+                    <p class="small text-muted-custom fw-semibold mb-0">Aliados que impulsan la economía local</p>
                 </div>
             </div>
 
             <!-- TARJETA CON LAS 3 VENTAJAS -->
             <div class="bento-item-features bento-card p-4 d-flex flex-column justify-content-center">
                 <div class="d-flex flex-column gap-3">
-                    <!-- Más flujo de clientes -->
                     <div class="d-flex align-items-center gap-3">
                         <div class="feature-icon-circle bg-verde-suave text-verde">
                             <i class="bi bi-graph-up-arrow"></i>
@@ -136,7 +137,6 @@
                         <span class="fw-bold text-verde" style="font-size: 1.05rem;">Más flujo de clientes</span>
                     </div>
 
-                    <!-- Nuevos ingresos -->
                     <div class="d-flex align-items-center gap-3">
                         <div class="feature-icon-circle bg-amarillo-suave text-amarillo">
                             <i class="bi bi-cash-coin"></i>
@@ -144,7 +144,6 @@
                         <span class="fw-bold text-verde" style="font-size: 1.05rem;">Nuevos ingresos</span>
                     </div>
 
-                    <!-- Soporte continuo -->
                     <div class="d-flex align-items-center gap-3">
                         <div class="feature-icon-circle bg-verde-suave text-verde">
                             <i class="bi bi-headset"></i>
@@ -156,66 +155,56 @@
         </div>
     </section>
 
-    <!-- Carrusel -->
+    <!-- Carrusel con fotos reales (Título Nosotros / Noticias) -->
     <section class="container pb-5 fade-in-up seccion-decorada">
         <div class="bg-blob" style="width: 320px; height: 320px; background: rgba(234, 179, 8, 0.14); bottom: -80px; left: -120px;"></div>
         <div class="bg-blob" style="width: 360px; height: 360px; background: rgba(26, 74, 56, 0.10); top: -60px; right: -140px;"></div>
 
         <div class="mb-4">
-            <h2 class="fw-bold text-verde mb-1">Nuestro Ecosistema</h2>
-            <p class="text-muted-custom mb-0">Descubre cómo transformamos tu negocio</p>
+            <h2 class="fw-bold text-verde mb-1">Nosotros</h2>
+            <p class="text-muted-custom mb-0">Conoce las noticias, novedades y el impacto real de Districol en las comunidades y comercios de Colombia.</p>
         </div>
 
         <div id="carouselEcosistema" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-inner">
+                <!-- Slide 1 -->
                 <div class="carousel-item active">
                     <div class="carousel-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1600&h=600&fit=crop" class="d-block w-100" alt="Pagos">
+                        <img src="/img/foto-corresponsal.jpeg" class="d-block w-100" style="object-position: center 20%;" alt="Corresponsal Districol">
                         <div class="carousel-overlay"></div>
                         <div class="carousel-caption">
                             <div class="caption-content">
-                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Pagos Rápidos</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Acepta pagos en tu negocio</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Olvídate del efectivo. Recibe transferencias, pagos con tarjeta y códigos QR de forma inmediata.</p>
+                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Atención Cercana</span>
+                                <h2 class="display-5 fw-bold text-white mb-3">Puntos que generan confianza</h2>
+                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Corresponsales comprometidos brindando servicio seguro, ágil y humano a su comunidad.</p>
                             </div>
                         </div>
                     </div>
                 </div>
+                <!-- Slide 2 -->
                 <div class="carousel-item">
                     <div class="carousel-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1556745753-6b649f019a91?q=80&w=1600&h=600&fit=crop" class="d-block w-100" alt="Retiros">
+                        <img src="/img/foto-comercio.jpeg" class="d-block w-100" style="object-position: center 35%;" alt="Pagos y recaudos">
                         <div class="carousel-overlay"></div>
                         <div class="carousel-caption">
                             <div class="caption-content">
-                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Efectivo</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Retiros y depósitos</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Conviértete en el banco de tu comunidad. Ofrece retiros y depósitos sin que tus clientes tengan que viajar.</p>
+                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Operación Real</span>
+                                <h2 class="display-5 fw-bold text-white mb-3">Pagos, giros y recaudos en tu negocio</h2>
+                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Facilitamos las transacciones diarias de tus clientes con herramientas confiables y soporte continuo.</p>
                             </div>
                         </div>
                     </div>
                 </div>
+                <!-- Slide 3 -->
                 <div class="carousel-item">
                     <div class="carousel-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?q=80&w=1600&h=600&fit=crop" class="d-block w-100" alt="Crecimiento">
-                        <div class="carousel-overlay"></div>
-                        <div class="carousel-caption">
-                            <div class="caption-content">
-                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Crecimiento</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Haz crecer tu negocio</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Atrae más clientes a tu tienda y aumenta tus ingresos ofreciendo servicios financieros de valor.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <div class="carousel-img-wrapper">
-                        <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?q=80&w=1600&h=600&fit=crop" class="d-block w-100" alt="Comunidad">
+                        <img src="/img/foto-tienda.jpeg" class="d-block w-100" style="object-position: center 30%;" alt="Tienda de barrio">
                         <div class="carousel-overlay"></div>
                         <div class="carousel-caption">
                             <div class="caption-content">
                                 <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Comunidad</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Más cerca de la gente</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Sé el aliado que tu barrio necesita. Ofrece servicios financieros y ayuda a tu comunidad a crecer.</p>
+                                <h2 class="display-5 fw-bold text-white mb-3">Impulsando el comercio local</h2>
+                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Tiendas y establecimientos aliados que fortalecen la economía de sus barrios todos los días.</p>
                             </div>
                         </div>
                     </div>
@@ -235,7 +224,6 @@
                 <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="0" class="active bg-white" aria-current="true" aria-label="Slide 1"></button>
                 <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="1" class="bg-white" aria-label="Slide 2"></button>
                 <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="2" class="bg-white" aria-label="Slide 3"></button>
-                <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="3" class="bg-white" aria-label="Slide 4"></button>
             </div>
         </div>
     </section>
@@ -252,7 +240,7 @@
         </div>
     </section>
 
-    <!-- MISIÓN, VISIÓN Y VALORES (Reemplaza el bloque anterior de impacto) -->
+    <!-- MISIÓN, VISIÓN Y VALORES -->
     <section class="section-diagonal fade-in-up position-relative">
         <div class="position-absolute top-50 start-50 translate-middle bg-warning rounded-circle opacity-25" style="width: 400px; height: 400px; filter: blur(100px); z-index: -1;"></div>
 
@@ -273,7 +261,6 @@
                             <i class="bi bi-bullseye text-verde fs-2"></i>
                         </div>
                         <h4 class="fw-bold text-verde mb-3">Misión</h4>
-                        <!-- 👇 AQUÍ VA EL TEXTO DE LA MISIÓN -->
                         <p class="text-muted-custom mb-0" style="line-height: 1.7;">
                             [Espacio para el texto de la Misión de Districol. Aquí se describirá el propósito principal, a quién servimos y cómo impulsamos la inclusión financiera en el país.]
                         </p>
@@ -287,7 +274,6 @@
                             <i class="bi bi-eye text-amarillo fs-2"></i>
                         </div>
                         <h4 class="fw-bold text-verde mb-3">Visión</h4>
-                        <!-- 👇 AQUÍ VA EL TEXTO DE LA VISIÓN -->
                         <p class="text-muted-custom mb-0" style="line-height: 1.7;">
                             [Espacio para el texto de la Visión de Districol. Aquí se plasmará la meta a futuro, el impacto esperado en la red de corresponsales y la proyección de la empresa.]
                         </p>
@@ -301,7 +287,6 @@
                             <i class="bi bi-gem text-verde fs-2"></i>
                         </div>
                         <h4 class="fw-bold text-verde mb-3">Valores</h4>
-                        <!-- 👇 AQUÍ VA EL TEXTO DE LOS VALORES -->
                         <p class="text-muted-custom mb-0" style="line-height: 1.7;">
                             [Espacio para los Valores corporativos de Districol: compromiso, transparencia, seguridad, servicio y acompañamiento continuo.]
                         </p>
@@ -311,7 +296,7 @@
         </div>
     </section>
 
-    <!-- Ser corresponsal (CORREGIDO: margen superior y z-index para que no lo tape la diagonal) -->
+    <!-- Ser corresponsal -->
     <section class="container mt-5 pt-4 mb-5 pb-5 fade-in-up position-relative" style="z-index: 3;">
         <div class="bento-card p-4 p-lg-5">
             <div class="row align-items-center g-4">
@@ -324,9 +309,8 @@
                     <a href="/vinculacion" class="btn btn-v2-amarillo">Quiero ser corresponsal <i class="bi bi-arrow-right ms-2"></i></a>
                 </div>
                 <div class="col-lg-6">
-                    <!-- Imagen con la tarjeta interna bien cuadrada sin cortarse -->
                     <div class="position-relative img-hover-zoom rounded-4">
-                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=800&auto=format&fit=crop" alt="Tendero" class="img-fluid rounded-4 w-100" style="object-fit: cover; height: 380px;">
+                        <img src="/img/foto-corresponsal.jpeg" alt="Corresponsal Districol" class="img-fluid rounded-4 w-100" style="object-fit: cover; object-position: center 20%; height: 380px;">
                         
                         <div class="position-absolute bottom-0 end-0 bg-white p-3 p-md-4 rounded-4 shadow-lg m-3" style="max-width: 265px; border: 1px solid rgba(13, 46, 35, 0.06);">
                             <ul class="list-unstyled mb-0 d-flex flex-column gap-3">
@@ -373,7 +357,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
-                    <h6 class="fw-bold text-amarillo mb-3">Información</h6>
+                    <h6 class="fw-bold mb-3 text-amarillo">Información</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
                         <li><a href="#" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
                         <li><a href="#" class="text-decoration-none text-white opacity-75">Cobertura</a></li>
