@@ -75,6 +75,12 @@
             object-fit: cover;
             object-position: center 25%;
         }
+
+        /* Estilo para placeholders de Valores en espera */
+        .valor-placeholder {
+            border: 1.5px dashed rgba(26, 74, 56, 0.20) !important;
+            background: #fbfdf9;
+        }
     </style>
 </head>
 <body>
@@ -155,7 +161,7 @@
         </div>
     </section>
 
-    <!-- Carrusel con fotos reales (Título Nosotros / Noticias) -->
+    <!-- Carrusel con fotos reales -->
     <section class="container pb-5 fade-in-up seccion-decorada">
         <div class="bg-blob" style="width: 320px; height: 320px; background: rgba(234, 179, 8, 0.14); bottom: -80px; left: -120px;"></div>
         <div class="bg-blob" style="width: 360px; height: 360px; background: rgba(26, 74, 56, 0.10); top: -60px; right: -140px;"></div>
@@ -240,7 +246,7 @@
         </div>
     </section>
 
-    <!-- MISIÓN, VISIÓN Y VALORES -->
+    <!-- MISIÓN, VISIÓN, PROPÓSITO  Y VALORES -->
     <section class="section-diagonal fade-in-up position-relative">
         <div class="position-absolute top-50 start-50 translate-middle bg-warning rounded-circle opacity-25" style="width: 400px; height: 400px; filter: blur(100px); z-index: -1;"></div>
 
@@ -249,7 +255,7 @@
                 <span class="badge bg-white text-verde px-3 py-2 rounded-pill fw-bold mb-3 shadow-sm">
                     <i class="bi bi-compass me-1"></i> Nuestra Esencia
                 </span>
-                <h2 class="display-6 fw-bold text-verde mb-2">Misión, Visión y Valores</h2>
+                <h2 class="display-6 fw-bold text-verde mb-2">Misión, Visión y Propósito</h2>
                 <p class="text-muted-custom fw-semibold mb-0">El propósito que guía cada paso de Districol</p>
             </div>
 
@@ -261,8 +267,8 @@
                             <i class="bi bi-bullseye text-verde fs-2"></i>
                         </div>
                         <h4 class="fw-bold text-verde mb-3">Misión</h4>
-                        <p class="text-muted-custom mb-0" style="line-height: 1.7;">
-                            [Espacio para el texto de la Misión de Districol. Aquí se describirá el propósito principal, a quién servimos y cómo impulsamos la inclusión financiera en el país.]
+                        <p class="text-muted-custom mb-0" style="line-height: 1.7; font-size: 0.95rem;">
+                            Impulsar el acceso a servicios financieros de alta calidad mediante la gestión eficiente y colaborativa de nuestro equipo y la articulación con aliados estratégicos. Somos más que una red de corresponsales: integramos soluciones financieras que generan valor sostenible, fortalecen la inclusión y contribuyen al desarrollo económico del país.
                         </p>
                     </div>
                 </div>
@@ -274,24 +280,73 @@
                             <i class="bi bi-eye text-amarillo fs-2"></i>
                         </div>
                         <h4 class="fw-bold text-verde mb-3">Visión</h4>
-                        <p class="text-muted-custom mb-0" style="line-height: 1.7;">
-                            [Espacio para el texto de la Visión de Districol. Aquí se plasmará la meta a futuro, el impacto esperado en la red de corresponsales y la proyección de la empresa.]
+                        <p class="text-muted-custom mb-0" style="line-height: 1.7; font-size: 0.95rem;">
+                            Posicionarnos como la compañía líder en servicios financieros que, a través de alianzas estratégicas y un equipo altamente comprometido, redefine los estándares de acceso, confianza y experiencia del usuario en el mercado nacional.
                         </p>
                     </div>
                 </div>
 
-                <!-- VALORES -->
+                <!-- PROPÓSITO 2026 -->
                 <div class="col-md-12 col-lg-4">
                     <div class="bento-card p-4 p-lg-5 h-100 text-center">
                         <div class="bg-verde-suave rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 68px; height: 68px;">
-                            <i class="bi bi-gem text-verde fs-2"></i>
+                            <i class="bi bi-flag text-verde fs-2"></i>
                         </div>
-                        <h4 class="fw-bold text-verde mb-3">Valores</h4>
-                        <p class="text-muted-custom mb-0" style="line-height: 1.7;">
-                            [Espacio para los Valores corporativos de Districol: compromiso, transparencia, seguridad, servicio y acompañamiento continuo.]
+                        <h4 class="fw-bold text-verde mb-3">Propósito</h4>
+                        <p class="text-muted-custom mb-0" style="line-height: 1.7; font-size: 0.95rem;">
+                            Impulsar la inclusión económica y el desarrollo sostenible en Colombia, ampliando el acceso a servicios financieros y oportunidades comerciales a través de una red sólida de comercios aliados que generan valor para sus comunidades, nuestros socios estratégicos y la organización.
                         </p>
                     </div>
                 </div>
+
+                <!-- BLOQUE DE VALORES (Visible con placeholder a la espera de información) -->
+                <div class="col-12 mt-2">
+                    <div class="bento-card p-4 p-lg-5">
+                        <div class="text-center mb-4">
+                            <div class="bg-amarillo-suave rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                <i class="bi bi-gem text-amarillo fs-3"></i>
+                            </div>
+                            <span class="badge bg-amarillo-suave text-verde px-3 py-1 rounded-pill fw-bold mb-2" style="font-size: 0.75rem;">
+                                <i class="bi bi-hourglass-split me-1"></i> Próximamente
+                            </span>
+                            <h4 class="fw-bold text-verde mb-2">Nuestros Valores</h4>
+                            <p class="text-muted-custom mb-0">Los principios que nos definen y guían nuestra gestión diaria.</p>
+                        </div>
+
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
+                                    <i class="bi bi-hand-thumbs-up text-verde fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold text-verde mb-1">Valor 1</h6>
+                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
+                                    <i class="bi bi-eye text-verde fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold text-verde mb-1">Valor 2</h6>
+                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
+                                    <i class="bi bi-shield-check text-verde fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold text-verde mb-1">Valor 3</h6>
+                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
+                                    <i class="bi bi-people text-verde fs-4 mb-2 d-block"></i>
+                                    <h6 class="fw-bold text-verde mb-1">Valor 4</h6>
+                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- FIN BLOQUE DE VALORES -->
+
             </div>
         </div>
     </section>
@@ -366,7 +421,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-4">
-                    <h6 class="fw-bold mb-3 text-amarillo">Contacto</h6>
+                    <h6 class="fw-bold text-amarillo mb-3">Contacto</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
