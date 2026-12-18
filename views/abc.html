@@ -21,10 +21,9 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
             <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Ecosistema</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Servicios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="#">Beneficios</a></li>
-                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/faq">Preguntas</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/vinculacion">Quiero ser corresponsal</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/dashboard">Soy Corresponsal</a></li>
             </ul>
             <a href="/dashboard" class="btn btn-outline-verde py-2 px-4 mt-3 mt-lg-0">
                 <i class="bi bi-arrow-left me-1"></i> Volver a Módulos
@@ -42,13 +41,60 @@
                 ABC del <span class="text-amarillo">Corresponsal</span>
             </h1>
             <p class="fs-5 text-muted-custom mb-4 mx-auto" style="max-width: 640px;">
-                Orientación completa para tu operación y atención con Districol. Encuentra respuestas sobre equipos, novedades operativas, comprobantes, actualización de datos, seguridad y canales de atención.
+                Orientación completa para tu operación y atención con Districol. Encuentra respuestas sobre equipos, novedades operativas, comprobantes, Wompi, actualización de datos, seguridad y canales de atención.
             </p>
 
             <!-- Buscador -->
             <div class="faq-search mx-auto">
                 <i class="bi bi-search"></i>
-                <input type="text" id="abcSearch" class="form-control" placeholder="Busca un tema… (ej: datáfono, compensación, cierre)">
+                <input type="text" id="abcSearch" class="form-control" placeholder="Busca un tema… (ej: datáfono, compensación, wompi, rollos)">
+            </div>
+        </div>
+    </section>
+
+    <!-- MANUALES PDF DESTACADOS -->
+    <section class="container mt-4 fade-in-up">
+        <div class="bento-card p-4 p-md-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-5">
+                    <span class="badge bg-verde-suave text-verde px-3 py-1 rounded-pill fw-bold mb-2">
+                        <i class="bi bi-file-earmark-pdf me-1"></i> Documentación Oficial
+                    </span>
+                    <h3 class="fw-bold text-verde mb-2">Manuales Operativos (PDF)</h3>
+                    <p class="text-muted-custom mb-0 small">
+                        Consulta o descarga los manuales completos en formato PDF para profundizar en la operación del corresponsal y el nuevo datáfono Wompi.
+                    </p>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-3">
+                        <!-- Manual 1 -->
+                        <div class="col-md-6">
+                            <a href="/docs/MAN-GYC-001-V2-Manual-Corresponsal-Bancario.pdf" target="_blank" rel="noopener noreferrer" class="d-flex align-items-center p-3 border rounded-4 bg-white text-decoration-none shadow-sm h-100" style="transition: transform 0.2s;">
+                                <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 46px; height: 46px; flex-shrink: 0;">
+                                    <i class="bi bi-file-earmark-text fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold text-verde mb-1">Manual del Corresponsal Bancario</h6>
+                                    <small class="text-muted-custom d-block">MAN-GYC-001 Versión 2</small>
+                                    <span class="small fw-bold text-amarillo">Abrir PDF <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                        <!-- Manual 2 -->
+                        <div class="col-md-6">
+                            <a href="/docs/Manual-Operativo-Datafono-Wompi.pdf" target="_blank" rel="noopener noreferrer" class="d-flex align-items-center p-3 border rounded-4 bg-white text-decoration-none shadow-sm h-100" style="transition: transform 0.2s;">
+                                <div class="bg-amarillo-suave text-amarillo rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 46px; height: 46px; flex-shrink: 0;">
+                                    <i class="bi bi-phone fs-4"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold text-verde mb-1">Manual Operativo Datáfono Wompi</h6>
+                                    <small class="text-muted-custom d-block">Guía práctica del dispositivo</small>
+                                    <span class="small fw-bold text-amarillo">Abrir PDF <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -57,6 +103,7 @@
     <section class="container mt-5 fade-in-up">
         <div class="d-flex flex-wrap justify-content-center gap-2 mb-5 faq-filters" id="abcFilters">
             <button class="faq-chip active" data-filter="all"><i class="bi bi-grid me-1"></i>Todos</button>
+            <button class="faq-chip" data-filter="wompi"><i class="bi bi-credit-card-2-front me-1"></i>Wompi</button>
             <button class="faq-chip" data-filter="equipos"><i class="bi bi-tools me-1"></i>Equipos</button>
             <button class="faq-chip" data-filter="operacion"><i class="bi bi-arrow-left-right me-1"></i>Operación</button>
             <button class="faq-chip" data-filter="gestion"><i class="bi bi-gear me-1"></i>Gestión</button>
@@ -67,11 +114,168 @@
         </div>
     </section>
 
-    <!-- LISTA ABC (Nota: se quitó la clase fade-in-up aquí para evitar que quede en blanco) -->
+    <!-- LISTA ABC -->
     <section class="container pb-5">
         <div class="row justify-content-center">
             <div class="col-lg-10">
                 <div class="accordion faq-accordion" id="abcAccordion">
+
+                    <!-- ================================================== -->
+                    <!-- NUEVA SECCIÓN: WOMIP / MIGRACIÓN Y DASHBOARD (abc28 - abc32) -->
+                    <!-- ================================================== -->
+
+                    <!-- abc28: Migración a Wompi -->
+                    <div class="accordion-item faq-item" data-category="wompi">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc28">
+                                <span class="faq-icon"><i class="bi bi-phone"></i></span>
+                                Migración a Wompi: ¿Qué es y qué cambia en mi corresponsal?
+                            </button>
+                        </h2>
+                        <div id="abc28" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
+                            <div class="accordion-body faq-body">
+                                <p><strong>¿Qué es Wompi?</strong><br>
+                                Es una plataforma de pagos que impulsa ventas físicas y digitales y es el nuevo proveedor logístico de corresponsales bancarios del formato uno a uno del grupo Cibest (antes Bancolombia).</p>
+
+                                <p><strong>¿Es obligatorio el cambio?</strong><br>
+                                Sí. El cambio de tecnología aplica para todos los corresponsales bancarios Uno a Uno y Agregador; ya no estará disponible el datáfono anterior. Si no se usa el nuevo datáfono Wompi, no se podrá operar en el comercio.</p>
+
+                                <p><strong>¿Cambia algo en la transaccionalidad o genero cobros?</strong><br>
+                                No cambia el flujo de las transacciones y se mantiene el respaldo de Bancolombia y Nequi. El corresponsal <strong>no debe generar ningún cobro por comisión</strong> al cliente por las transacciones realizadas.</p>
+
+                                <p><strong>¿Por qué algunos tienen Wompi y otros no? ¿Puedo mantener la tecnología vieja o Redeban?</strong><br>
+                                El reemplazo es gradual por municipios. Una vez llegue el turno, debes usar la nueva tecnología. El datáfono Redeban debe entregarse apagado y sin conexión (se firma acta de entrega con fecha y hora); no deben registrarse transacciones posteriores.</p>
+
+                                <p><strong>¿La plataforma SOMOS sigue funcionando? ¿Qué pasa si hay diferencia de estados?</strong><br>
+                                SOMOS sigue funcionando independientemente del datáfono. Los saldos y cupos se afectan igual. Si notas diferencia de estado entre SOMOS y Wompi por temas de red, <strong>siempre haz caso a la información de Wompi (voucher Wompi)</strong> y monitorea que SOMOS se actualice (suele pasar al día hábil siguiente).</p>
+
+                                <p class="mb-0"><strong>¿Por qué el voucher sale con marca Wompi?</strong><br>
+                                Porque Wompi es la red tecnológica que procesa las transacciones actualmente.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- abc29: Acceso Dashboard Wompi y contraseña -->
+                    <div class="accordion-item faq-item" data-category="wompi">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc29">
+                                <span class="faq-icon"><i class="bi bi-box-arrow-in-right"></i></span>
+                                Acceso al Dashboard Wompi, credenciales y recuperación de contraseña
+                            </button>
+                        </h2>
+                        <div id="abc29" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
+                            <div class="accordion-body faq-body">
+                                <p><strong>¿Cómo ingreso al Dashboard de Corresponsales Wompi?</strong><br>
+                                Entra a <a href="https://www.wompi.com" target="_blank" class="fw-bold text-verde">www.wompi.com</a> desde cualquier navegador (computador o celular) y haz clic en <strong>"Inicia sesión"</strong>. No necesitas descargar ninguna aplicación.</p>
+
+                                <p><strong>¿Cuál es mi usuario y contraseña?</strong><br>
+                                Son los mismos que usas en el datáfono (el nombre de usuario creado o tu correo electrónico). Si ya tenías credenciales de Wompi por otros servicios, harás una habilitación corta verificando tu usuario con un código temporal.</p>
+
+                                <p><strong>¿Qué hago si olvidé mi usuario o contraseña?</strong><br>
+                                En el login usa los enlaces "¿Has olvidado tu nombre de usuario?" o "¿Has olvidado tu contraseña?". También puedes ingresar a <a href="https://login.wompi.co/new-password-recovery" target="_blank" class="fw-bold text-verde">login.wompi.co/new-password-recovery</a>, digitar tu usuario del datáfono, registrar el código OTP que llega al correo y crear la nueva contraseña.</p>
+
+                                <p class="mb-0"><strong>¿Qué secciones tiene el Dashboard?</strong><br>
+                                En inicio verás el saldo general. El menú lateral incluye: <em>Inicio, Corresponsales, Roles y Usuarios, Desarrollo y Cuenta comercio</em>. La sección más importante para el CB es <strong>Corresponsales</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- abc30: Saldos, movimientos y roles -->
+                    <div class="accordion-item faq-item" data-category="wompi">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc30">
+                                <span class="faq-icon"><i class="bi bi-people"></i></span>
+                                Dashboard Wompi: Saldos, movimientos, roles y gestión de usuarios
+                            </button>
+                        </h2>
+                        <div id="abc30" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
+                            <div class="accordion-body faq-body">
+                                <p><strong>Consulta de saldos y movimientos:</strong><br>
+                                En <em>Corresponsales</em> verás la Zona Transaccional con código del punto, saldo, cupo disponible y saldo de cierre del día anterior. Si tienes varios puntos, selecciónalos en el desplegable superior. En la pestaña <strong>Movimientos</strong> consultas transacciones (nombre, referencia, valor, fecha, red y estado) con filtro por fechas de hasta <strong>3 meses atrás</strong>.</p>
+
+                                <p><strong>Movimientos desde el datáfono:</strong><br>
+                                Puedes filtrar por número de referencia, tipo de transacción, estado y rango de fecha (hasta <strong>7 días atrás</strong>), combinando varios filtros a la vez.</p>
+
+                                <p><strong>Roles de usuario en el Dashboard:</strong></p>
+                                <ul>
+                                    <li><strong>SuperAdmin:</strong> Acceso a transacciones, crear usuarios y anulaciones.</li>
+                                    <li><strong>Administrador:</strong> Acceso a transacciones y crear usuarios (no anulaciones).</li>
+                                    <li><strong>Operador:</strong> Solo acceso a transacciones.</li>
+                                </ul>
+
+                                <p><strong>Creación y gestión de usuarios:</strong><br>
+                                Ve a <em>Roles y Usuarios > Corresponsales > Usuarios > Crear usuario</em>. Ingresa identificación, nombres, email, rol (Admin u Operador) y punto asignado. Llega un correo con el enlace <strong>"Activar mi usuario"</strong>. Estados posibles: <strong>Activo, Pendiente e Inactivo</strong>.</p>
+
+                                <p class="mb-0"><strong>Modificar o eliminar:</strong><br>
+                                El tipo/número de identificación y el correo <strong>no se pueden modificar</strong> tras crear el usuario (si se requiere, eliminar y crear de nuevo). Al eliminar un usuario se borra su historial irreversiblemente y se le notifica por correo.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- abc31: Comprobantes, anulaciones, rollos y bloqueo -->
+                    <div class="accordion-item faq-item" data-category="wompi">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc31">
+                                <span class="faq-icon"><i class="bi bi-receipt"></i></span>
+                                Comprobantes, anulaciones, rollos y bloqueo por inactividad (Wompi)
+                            </button>
+                        </h2>
+                        <div id="abc31" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
+                            <div class="accordion-body faq-body">
+                                <p><strong>Comprobantes y duplicados:</strong><br>
+                                Aunque los técnicos indican que la info queda en el sistema 3 meses (se valida ampliar el tiempo), puedes enviar duplicado desde el datáfono en <em>Movimientos</em>, busca la transacción con los filtros, selecciónala y pulsa <strong>"Compartir"</strong> (por SMS a celular o imprimir). El borrado de caché <strong>no elimina</strong> las transacciones del sistema.</p>
+
+                                <p><strong>Anulaciones:</strong><br>
+                                Desde el datáfono entra a <em>Movimientos</em>, selecciona la transacción dentro del tiempo estipulado (<strong>60 minutos</strong>) y elige <strong>"Solicitar anulación"</strong>. También se puede realizar con la asistencia de la línea de soporte. El botón de anulación es funcional.</p>
+
+                                <p><strong>Entrega y tiempos de rollos:</strong><br>
+                                Se entregan <strong>8 rollos</strong> (~4.500 transacciones) o <strong>16 rollos</strong> para puntos de mayor volumen. Tras la migración, al día siguiente Wompi envía automáticamente y contacta por WhatsApp. Tiempos ANS:
+                                </p>
+                                <ul>
+                                    <li><strong>Ciudad principal (visita técnica):</strong> 2 días hábiles.</li>
+                                    <li><strong>Intermedias (más de 1h y menos de 3h de bodega):</strong> 5 días hábiles.</li>
+                                    <li><strong>Lejanas (más de 3h):</strong> 10 días hábiles por operador logístico.</li>
+                                </ul>
+
+                                <p class="mb-0"><strong>Bloqueo por inactividad y botón de mensajes:</strong><br>
+                                No hay bloqueo automático configurable; el tiempo de inactividad es de ~5 minutos. Se recomienda <strong>cerrar sesión</strong> al finalizar cada operación. El botón de mensajes no está disponible por el momento.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- abc32: Soporte técnico, app y portátil -->
+                    <div class="accordion-item faq-item" data-category="wompi">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc32">
+                                <span class="faq-icon"><i class="bi bi-tools"></i></span>
+                                Soporte técnico Wompi, actualización de app y datáfono portátil
+                            </button>
+                        </h2>
+                        <div id="abc32" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
+                            <div class="accordion-body faq-body">
+                                <p><strong>¿El técnico deja clave temporal?</strong><br>
+                                No. Durante la configuración se usa un código de validación como parte del proceso, pero no es una clave temporal para el corresponsal.</p>
+
+                                <p><strong>¿Qué hago si la app de Wompi se elimina o no aparece?</strong><br>
+                                Radica el incidente en la línea de atención de TP y enviarán un técnico para ayudar con la novedad.</p>
+
+                                <p><strong>¿Cómo actualizo la app o versión del datáfono?</strong></p>
+                                <ol>
+                                    <li>Deja presionado el botón de encender/apagar para entrar al menú e ingresa a <strong>"Services"</strong>.</li>
+                                    <li>Selecciona <strong>"TEM Call"</strong>.</li>
+                                    <li>Haz clic en <strong>"Check for updates"</strong>.</li>
+                                    <li>Espera que cargue y muestre el check de aprobación en <em>Connecting, Downloading e Installing</em>, luego pulsa <strong>Close</strong> y busca la app de Wompi.</li>
+                                </ol>
+
+                                <p class="mb-0"><strong>Recomendaciones para datáfono portátil:</strong><br>
+                                Garantiza la conexión a internet (se configura desde el menú del datáfono ingresando la clave <strong>350000</strong>), usa siempre el cargador original para cuidar la batería y da buen uso al equipo. Para incidentes técnicos se mantiene el mismo canal habitual (WhatsApp <strong>311 2281819</strong>).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ================================================== -->
+                    <!-- SECCIÓN ORIGINAL DEL ABC (abc1 - abc27) -->
+                    <!-- ================================================== -->
 
                     <!-- 1. EQUIPOS Y DISPOSITIVOS -->
                     <div class="accordion-item faq-item" data-category="equipos">
@@ -252,7 +456,7 @@
                     </div>
 
                     <!-- 3. COMPROBANTES Y SOPORTES -->
-                                        <div class="accordion-item faq-item" data-category="operacion">
+                    <div class="accordion-item faq-item" data-category="operacion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc10">
                                 <span class="faq-icon"><i class="bi bi-printer"></i></span>
@@ -263,7 +467,6 @@
                             <div class="accordion-body faq-body">
                                 <p class="mb-3">Verifica el estado de la transacción y consulta el procedimiento de recuperación de comprobantes de la plataforma utilizada. Si no encuentras el soporte, reporta la novedad.</p>
                                 
-                                <!-- ALERTA DESTACADA -->
                                 <div class="alert alert-danger d-flex align-items-center border-0 shadow-sm mb-0" role="alert" style="background-color: #fee2e2; color: #991b1b;">
                                     <i class="bi bi-exclamation-octagon-fill fs-4 me-3 text-danger"></i>
                                     <div>
@@ -271,8 +474,6 @@
                                         Sin comprobante no se entrega ni se recibe dinero.
                                     </div>
                                 </div>
-                                <!-- FIN ALERTA -->
-                                
                             </div>
                         </div>
                     </div>
@@ -306,7 +507,7 @@
                     </div>
 
                     <!-- 4. GESTIÓN Y CIERRES -->
-                                        <div class="accordion-item faq-item" data-category="gestion">
+                    <div class="accordion-item faq-item" data-category="gestion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc13">
                                 <span class="faq-icon"><i class="bi bi-arrow-left-right"></i></span>
@@ -317,83 +518,73 @@
                             <div class="accordion-body faq-body">
                                 <p class="mb-4 fs-6">En tu corresponsal puedes realizar las siguientes operaciones:</p>
                                 
-                                <!-- NUEVA GRILLA DE TRANSACCIONES -->
                                 <div class="row g-3">
-                                    <!-- Retiros -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-cash-coin fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Retiros</span>
                                         </div>
                                     </div>
-                                    <!-- Depósito ahorro -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-piggy-bank fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Depósito ahorro</span>
                                         </div>
                                     </div>
-                                    <!-- Depósito corriente -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-bank fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Depósito corriente</span>
                                         </div>
                                     </div>
-                                    <!-- Recaudo -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-receipt fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Recaudo</span>
                                         </div>
                                     </div>
-                                    <!-- Transacciones Nequi -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-phone fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Transacciones Nequi</span>
                                         </div>
                                     </div>
-                                    <!-- Transferencias -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-send fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Transferencias</span>
                                         </div>
                                     </div>
-                                    <!-- Pago en Efectivo -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-wallet2 fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Pago en Efectivo</span>
                                         </div>
                                     </div>
-                                    <!-- Consultas de saldo -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-search fs-4"></i>
                                             </div>
                                             <span class="fw-bold text-verde" style="font-size: 1.05rem;">Consultas de saldo</span>
                                         </div>
                                     </div>
-                                    <!-- Cambios de clave -->
                                     <div class="col-12 col-sm-6 col-md-4">
-                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm" style="transition: transform 0.2s;">
+                                        <div class="d-flex align-items-center p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="bg-verde-suave text-verde rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 48px; height: 48px; flex-shrink: 0;">
                                                 <i class="bi bi-key fs-4"></i>
                                             </div>
@@ -401,8 +592,6 @@
                                         </div>
                                     </div>
                                 </div>
-                                <!-- FIN DE LA GRILLA -->
-                                
                             </div>
                         </div>
                     </div>
@@ -419,7 +608,7 @@
                                 <p>El cierre diario es obligatorio y debe realizarse todos los días siguiendo estos pasos:</p>
                                 <ol class="mb-3">
                                     <li class="mb-2">Selecciona en el datáfono la opción <strong>Cuadre de caja</strong> (podrás ver transacciones de entrada/salida, cantidad y monto).</li>
-                                    <li class="mb-2">Ingresa a la página <strong>SOMOS</strong> (<a href="https://www.somosbancolombia.com.co/login" target="_blank">somosbancolombia.com.co</a>) o <strong>Wompi</strong> (<a href="https://login.wompi.co/new-password-recovery" target="_blank">login.wompi.co</a>) y verifica la hora de actualización.</li>
+                                    <li class="mb-2">Ingresa a la página <strong>SOMOS</strong> (<a href="https://www.somosbancolombia.com.co/login" target="_blank">somosbancolombia.com.co</a>) o al Dashboard de <strong>Wompi</strong> (<a href="https://login.wompi.co/new-password-recovery" target="_blank">login.wompi.co</a>) y verifica la hora de actualización.</li>
                                     <li class="mb-2">Compara el valor de la plataforma con el efectivo físico en caja.</li>
                                     <li>Usa la calculadora de cierre como apoyo: <a href="https://www.districol.net/CierreDiario/index" target="_blank">Calculadora Districol</a>.</li>
                                 </ol>
@@ -450,7 +639,7 @@
                         </div>
                     </div>
 
-                                        <div class="accordion-item faq-item" data-category="gestion">
+                    <div class="accordion-item faq-item" data-category="gestion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc15">
                                 <span class="faq-icon"><i class="bi bi-arrow-repeat"></i></span>
@@ -460,14 +649,12 @@
                         <div id="abc15" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
                                 
-                                <!-- DEFINICIÓN -->
                                 <div class="p-3 mb-4 rounded-3" style="background-color: var(--v2-verde-suave); border-left: 4px solid var(--v2-verde-principal);">
                                     <p class="mb-0 fw-semibold text-verde" style="font-size: 1.05rem;">
                                         La compensación es el proceso mediante el cual se entrega el efectivo en un canal autorizado, con el propósito de liberar cupo y garantizar la continuidad de la operación del corresponsal bancario.
                                     </p>
                                 </div>
 
-                                <!-- CANALES AUTORIZADOS -->
                                 <h6 class="fw-bold text-verde mb-3"><i class="bi bi-check2-circle me-2"></i>Canales autorizados para compensar</h6>
                                 <ul class="list-unstyled text-muted-custom mb-4" style="line-height: 1.8;">
                                     <li><i class="bi bi-check-circle-fill text-verde me-2" style="font-size: 0.85rem;"></i> Sucursales físicas de Bancolombia.</li>
@@ -479,9 +666,7 @@
 
                                 <h6 class="fw-bold text-verde mb-3"><i class="bi bi-info-circle me-2"></i>Instrucciones según el canal</h6>
                                 
-                                <!-- GRILLA DE INSTRUCCIONES -->
                                 <div class="row g-3 mb-4">
-                                    <!-- App Bancolombia -->
                                     <div class="col-md-4">
                                         <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="d-flex align-items-center mb-2">
@@ -495,7 +680,6 @@
                                         </div>
                                     </div>
                                     
-                                    <!-- Corresponsal / Cajero -->
                                     <div class="col-md-4">
                                         <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="d-flex align-items-center mb-2">
@@ -509,7 +693,6 @@
                                         </div>
                                     </div>
 
-                                    <!-- Sucursal Física -->
                                     <div class="col-md-4">
                                         <div class="p-3 border rounded-4 bg-white h-100 shadow-sm">
                                             <div class="d-flex align-items-center mb-2">
@@ -523,9 +706,7 @@
                                         </div>
                                     </div>
                                 </div>
-                                <!-- FIN GRILLA -->
 
-                                <!-- NOTA ADICIONAL (Mantenemos la alerta anterior) -->
                                 <div class="alert alert-warning border-0 small mb-0 mt-3" role="alert">
                                     <i class="bi bi-exclamation-triangle-fill me-2"></i>
                                     <strong>Nota adicional:</strong> El proceso también se puede realizar con el código de barras (solicitado al WhatsApp 3112281819). Una vez al mes se debe cargar la compensación a cero en <a href="https://www.districol.net/Compensaciones/prj/Cargacompesaciones.aspx" target="_blank" class="fw-bold text-verde">este enlace</a>.
@@ -550,7 +731,7 @@
                     </div>
 
                     <!-- 5. SOLICITUDES Y SERVICIO AL CLIENTE -->
-                                            <div class="accordion-item faq-item" data-category="servicio">
+                    <div class="accordion-item faq-item" data-category="servicio">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc17">
                                 <span class="faq-icon"><i class="bi bi-question-circle"></i></span>
@@ -568,15 +749,12 @@
                                 <p class="mb-0"><strong>¿Cómo consulto el avance o qué hago si no ha sido resuelta?</strong><br>
                                 Utiliza el número de caso por el canal en que fue registrada. Si no hay solución, solicita seguimiento sobre el caso existente e informa si cambió la situación o su impacto en la operación. Utiliza la ruta de escalamiento que Districol comunique.</p>
 
-                                <!-- NUEVA INDICACIÓN SUTIL -->
                                 <div class="mt-4 pt-3 border-top">
                                     <p class="mb-0 text-muted-custom" style="font-size: 0.95rem; line-height: 1.6;">
-                                        <i class="bi text-verde me-2 fs-5 align-middle"></i>
+                                        <i class="bi bi-person-badge text-verde me-2 fs-5 align-middle"></i>
                                         <strong class="text-verde">Acompañamiento directo:</strong> Recuerda que siempre cuentas con el respaldo y la comunicación directa del <strong>gestor que realizó la apertura de tu Corresponsal Bancario</strong>.
                                     </p>
                                 </div>
-                                <!-- FIN DE LA INDICACIÓN -->
-                                
                             </div>
                         </div>
                     </div>
@@ -652,7 +830,7 @@
                         </div>
                     </div>
 
-                                       <div class="accordion-item faq-item" data-category="datos">
+                    <div class="accordion-item faq-item" data-category="datos">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc20">
                                 <span class="faq-icon"><i class="bi bi-pause-circle"></i></span>
@@ -695,7 +873,7 @@
                         </div>
                     </div>
 
-                                        <div class="accordion-item faq-item" data-category="seguridad">
+                    <div class="accordion-item faq-item" data-category="seguridad">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc22">
                                 <span class="faq-icon"><i class="bi bi-exclamation-octagon"></i></span>
@@ -761,7 +939,7 @@
                         </div>
                     </div>
 
-                    <div class="accordion-item faq-item" data-category="capacitacion">
+                                        <div class="accordion-item faq-item" data-category="capacitacion">
                         <h2 class="accordion-header">
                             <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#abc26">
                                 <span class="faq-icon"><i class="bi bi-lightbulb"></i></span>
@@ -770,7 +948,7 @@
                         </h2>
                         <div id="abc26" class="accordion-collapse collapse" data-bs-parent="#abcAccordion">
                             <div class="accordion-body faq-body">
-                                <p class="mb-0">Comparte tu sugerencia por el canal oficial de Servicio o en <strong>Tu opinión cuenta</strong>, cuando esté disponible. Describe la necesidad, cómo afecta tu operación y qué solución propones.</p>
+                                <p class="mb-0">Comparte tu sugerencia por el canal oficial de Servicio o en <a href="https://www.districol.net/NPS/" target="_blank" rel="noopener noreferrer" class="fw-bold text-verde">Tu opinión cuenta</a>, cuando esté disponible. Describe la necesidad, cómo afecta tu operación y qué solución propones.</p>
                             </div>
                         </div>
                     </div>
@@ -812,9 +990,9 @@
                 <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
                     <h6 class="fw-bold mb-3 text-amarillo">Enlaces</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
-                        <li><a href="/" class="text-decoration-none text-white opacity-75">Inicio</a></li>
-                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Módulos</a></li>
-                        <li><a href="/faq" class="text-decoration-none text-white opacity-75">Preguntas</a></li>
+                        <li><a href="/" class="text-decoration-none text-white opacity-75">Nosotros</a></li>
+                        <li><a href="/vinculacion" class="text-decoration-none text-white opacity-75">Quiero ser corresponsal</a></li>
+                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Soy Corresponsal</a></li>
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
@@ -886,7 +1064,6 @@
             });
         });
 
-        // 👇 LÍNEA AGREGADA PARA QUE CARGUE TODO POR DEFECTO AL ENTRAR
         filterABC();
     </script>
 </body>
