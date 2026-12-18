@@ -76,10 +76,66 @@
             object-position: center 25%;
         }
 
-        /* Estilo para placeholders de Valores en espera */
-        .valor-placeholder {
-            border: 1.5px dashed rgba(26, 74, 56, 0.20) !important;
-            background: #fbfdf9;
+        /* ==== TARJETAS DE VALORES COMPACTAS E INTERACTIVAS ==== */
+        .valor-card {
+            width: 100%;
+            background: #ffffff;
+            border: 1.5px solid rgba(13, 46, 35, 0.08);
+            box-shadow: 0 6px 18px -10px rgba(13, 46, 35, 0.12);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+            cursor: pointer;
+            outline: none;
+        }
+        .valor-card:hover,
+        .valor-card:focus-visible {
+            transform: translateY(-5px);
+            border-color: var(--v2-amarillo);
+            background: #fffdf5;
+            box-shadow: 0 16px 30px -12px rgba(13, 46, 35, 0.22);
+        }
+        .valor-card:hover .valor-icon-circle {
+            transform: scale(1.1);
+        }
+        .valor-icon-circle {
+            transition: transform 0.25s ease;
+        }
+        .valor-hint {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--v2-amarillo-oscuro);
+            opacity: 0.8;
+            transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .valor-card:hover .valor-hint {
+            opacity: 1;
+            transform: translateY(1px);
+        }
+
+        /* ==== MODAL FLOTANTE DE VALORES ==== */
+        .modal-valor-content {
+            border: none;
+            border-radius: 28px;
+            overflow: hidden;
+            background: linear-gradient(180deg, #ffffff 0%, #fbfdf9 100%);
+            box-shadow: 0 30px 60px -20px rgba(13, 46, 35, 0.35);
+        }
+        .modal-valor-header {
+            background: linear-gradient(135deg, rgba(230, 240, 236, 0.9), rgba(254, 249, 195, 0.6));
+            border-bottom: 1px solid rgba(13, 46, 35, 0.06);
+            padding: 2rem 2rem 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+        .modal-valor-icon {
+            width: 74px;
+            height: 74px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 1rem auto;
+            box-shadow: 0 10px 22px -10px rgba(13, 46, 35, 0.2);
         }
     </style>
 </head>
@@ -246,7 +302,7 @@
         </div>
     </section>
 
-    <!-- MISIÓN, VISIÓN, PROPÓSITO  Y VALORES -->
+    <!-- MISIÓN, VISIÓN, PROPÓSITO Y VALORES -->
     <section class="section-diagonal fade-in-up position-relative">
         <div class="position-absolute top-50 start-50 translate-middle bg-warning rounded-circle opacity-25" style="width: 400px; height: 400px; filter: blur(100px); z-index: -1;"></div>
 
@@ -286,7 +342,7 @@
                     </div>
                 </div>
 
-                <!-- PROPÓSITO 2026 -->
+                <!-- PROPÓSITO -->
                 <div class="col-md-12 col-lg-4">
                     <div class="bento-card p-4 p-lg-5 h-100 text-center">
                         <div class="bg-verde-suave rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" style="width: 68px; height: 68px;">
@@ -299,48 +355,121 @@
                     </div>
                 </div>
 
-                <!-- BLOQUE DE VALORES (Visible con placeholder a la espera de información) -->
+                <!-- BLOQUE DE VALORES CORPORATIVOS (SOLO TÍTULOS, CLIC PARA VER TEXTO) -->
                 <div class="col-12 mt-2">
                     <div class="bento-card p-4 p-lg-5">
                         <div class="text-center mb-4">
                             <div class="bg-amarillo-suave rounded-circle mx-auto mb-3 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
                                 <i class="bi bi-gem text-amarillo fs-3"></i>
                             </div>
-                            <span class="badge bg-amarillo-suave text-verde px-3 py-1 rounded-pill fw-bold mb-2" style="font-size: 0.75rem;">
-                                <i class="bi bi-hourglass-split me-1"></i> Próximamente
-                            </span>
-                            <h4 class="fw-bold text-verde mb-2">Nuestros Valores</h4>
-                            <p class="text-muted-custom mb-0">Los principios que nos definen y guían nuestra gestión diaria.</p>
+                            <h4 class="fw-bold text-verde mb-2">Valores Corporativos</h4>
+                            <p class="text-muted-custom mb-0">Haz clic en cada valor para conocer su descripción.</p>
                         </div>
 
                         <div class="row g-3 justify-content-center">
-                            <div class="col-6 col-md-3">
-                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
-                                    <i class="bi bi-hand-thumbs-up text-verde fs-4 mb-2 d-block"></i>
-                                    <h6 class="fw-bold text-verde mb-1">Valor 1</h6>
-                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
-                                </div>
+                            <!-- 1. Innovación -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Innovación"
+                                        data-icon="bi-lightbulb"
+                                        data-theme="verde"
+                                        data-desc="Nos esforzamos para adoptar y desarrollar tecnologías avanzadas que mejoren la eficiencia y la experiencia del cliente.">
+                                    <div class="valor-icon-circle bg-verde-suave text-verde rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-lightbulb fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Innovación</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
                             </div>
-                            <div class="col-6 col-md-3">
-                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
-                                    <i class="bi bi-eye text-verde fs-4 mb-2 d-block"></i>
-                                    <h6 class="fw-bold text-verde mb-1">Valor 2</h6>
-                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
-                                </div>
+
+                            <!-- 2. Confianza -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Confianza"
+                                        data-icon="bi-shield-check"
+                                        data-theme="amarillo"
+                                        data-desc="Construimos relaciones basadas en la transparencia, la seguridad y la integridad en todas nuestras operaciones.">
+                                    <div class="valor-icon-circle bg-amarillo-suave text-amarillo rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-shield-check fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Confianza</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
                             </div>
-                            <div class="col-6 col-md-3">
-                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
-                                    <i class="bi bi-shield-check text-verde fs-4 mb-2 d-block"></i>
-                                    <h6 class="fw-bold text-verde mb-1">Valor 3</h6>
-                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
-                                </div>
+
+                            <!-- 3. Calidad del servicio -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Calidad del servicio"
+                                        data-icon="bi-award"
+                                        data-theme="verde"
+                                        data-desc="Nos comprometemos a brindar un servicio excepcional, capacitando a nuestros corresponsales y mejorando nuestros procesos.">
+                                    <div class="valor-icon-circle bg-verde-suave text-verde rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-award fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Calidad del servicio</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
                             </div>
-                            <div class="col-6 col-md-3">
-                                <div class="p-3 rounded-4 text-center h-100 valor-placeholder">
-                                    <i class="bi bi-people text-verde fs-4 mb-2 d-block"></i>
-                                    <h6 class="fw-bold text-verde mb-1">Valor 4</h6>
-                                    <p class="small text-muted-custom mb-0">A la espera de información oficial</p>
-                                </div>
+
+                            <!-- 4. Inclusión -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Inclusión"
+                                        data-icon="bi-people"
+                                        data-theme="amarillo"
+                                        data-desc="Promovemos la inclusión financiera, asegurando que nuestros servicios lleguen a todas las comunidades, especialmente las más vulnerables.">
+                                    <div class="valor-icon-circle bg-amarillo-suave text-amarillo rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-people fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Inclusión</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
+                            </div>
+
+                            <!-- 5. Responsabilidad social -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Responsabilidad social"
+                                        data-icon="bi-globe-americas"
+                                        data-theme="verde"
+                                        data-desc="Contribuimos al desarrollo económico y social de las comunidades a través de nuestras operaciones.">
+                                    <div class="valor-icon-circle bg-verde-suave text-verde rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-globe-americas fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Responsabilidad social</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
+                            </div>
+
+                            <!-- 6. Colaboración -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Colaboración"
+                                        data-icon="bi-diagram-3"
+                                        data-theme="amarillo"
+                                        data-desc="Fomentamos alianzas estratégicas y el trabajo en equipo para alcanzar nuestros objetivos comunes y ofrecer un valor agregado a nuestros clientes.">
+                                    <div class="valor-icon-circle bg-amarillo-suave text-amarillo rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-diagram-3 fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Colaboración</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
+                            </div>
+
+                            <!-- 7. Desarrollo -->
+                            <div class="col-6 col-sm-4 col-lg-3">
+                                <button type="button" class="valor-card p-3 p-md-4 rounded-4 text-center h-100 d-flex flex-column align-items-center justify-content-center"
+                                        data-title="Desarrollo"
+                                        data-icon="bi-graph-up-arrow"
+                                        data-theme="verde"
+                                        data-desc="Impulsamos el crecimiento integral de nuestro equipo, aliados y comunidades, promoviendo el aprendizaje continuo, el fortalecimiento de capacidades y la construcción de oportunidades que generen valor sostenible.">
+                                    <div class="valor-icon-circle bg-verde-suave text-verde rounded-circle mb-2 d-flex align-items-center justify-content-center" style="width: 48px; height: 48px;">
+                                        <i class="bi bi-graph-up-arrow fs-4"></i>
+                                    </div>
+                                    <h6 class="fw-bold text-verde mb-1">Desarrollo</h6>
+                                    <span class="valor-hint"><i class="bi bi-plus-circle me-1"></i>Ver detalle</span>
+                                </button>
                             </div>
                         </div>
                     </div>
@@ -412,7 +541,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
-                    <h6 class="fw-bold mb-3 text-amarillo">Información</h6>
+                    <h6 class="fw-bold text-amarillo mb-3">Información</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
                         <li><a href="#" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
                         <li><a href="#" class="text-decoration-none text-white opacity-75">Cobertura</a></li>
@@ -432,7 +561,66 @@
         </div>
     </footer>
 
+    <!-- MODAL FLOTANTE PARA LOS VALORES CORPORATIVOS -->
+    <div class="modal fade" id="valorModal" tabindex="-1" aria-labelledby="valorModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal-valor-content">
+                <div class="modal-valor-header">
+                    <button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    <div id="modalValorIcon" class="modal-valor-icon bg-verde-suave text-verde">
+                        <i class="bi bi-lightbulb"></i>
+                    </div>
+                    <h3 id="valorModalTitle" class="fw-bold text-verde mb-1">Valor</h3>
+                    <span class="badge bg-white text-verde border px-3 py-1 rounded-pill small">Valor Corporativo</span>
+                </div>
+                <div class="modal-body p-4 p-md-5 text-center">
+                    <p id="valorModalDesc" class="fs-5 text-muted-custom mb-4" style="line-height: 1.7;">
+                        Descripción del valor.
+                    </p>
+                    <button type="button" class="btn btn-v2-amarillo px-4" data-bs-dismiss="modal">
+                        Entendido
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="/js/effects.js"></script>
+
+    <!-- Script para abrir el modal con la información de cada valor -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const valorCards = document.querySelectorAll('.valor-card');
+            const valorModalEl = document.getElementById('valorModal');
+            const valorModal = new bootstrap.Modal(valorModalEl);
+            const modalIcon = document.getElementById('modalValorIcon');
+            const modalTitle = document.getElementById('valorModalTitle');
+            const modalDesc = document.getElementById('valorModalDesc');
+
+            valorCards.forEach(card => {
+                card.addEventListener('click', function () {
+                    const title = this.getAttribute('data-title');
+                    const desc = this.getAttribute('data-desc');
+                    const icon = this.getAttribute('data-icon');
+                    const theme = this.getAttribute('data-theme');
+
+                    modalTitle.textContent = title;
+                    modalDesc.textContent = desc;
+
+                    modalIcon.className = 'modal-valor-icon';
+                    if (theme === 'amarillo') {
+                        modalIcon.classList.add('bg-amarillo-suave', 'text-amarillo');
+                    } else {
+                        modalIcon.classList.add('bg-verde-suave', 'text-verde');
+                    }
+
+                    modalIcon.innerHTML = `<i class="bi ${icon}"></i>`;
+
+                    valorModal.show();
+                });
+            });
+        });
+    </script>
 </body>
 </html>
