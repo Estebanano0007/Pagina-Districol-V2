@@ -63,6 +63,34 @@
         }
         .req-list li { margin-bottom: 0.8rem; display: flex; align-items: flex-start; gap: 10px; }
         .req-list i { margin-top: 3px; }
+
+        /* Tarjeta destacada para el PDF de requisitos */
+        .pdf-card {
+            background: linear-gradient(135deg, #ffffff 0%, #fffdf5 100%);
+            border: 1.5px solid rgba(234, 179, 8, 0.35);
+            border-radius: var(--radio-lg);
+            box-shadow: 0 12px 30px -15px rgba(13, 46, 35, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            text-decoration: none;
+            display: block;
+        }
+        .pdf-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--v2-amarillo);
+            box-shadow: 0 20px 40px -15px rgba(234, 179, 8, 0.30);
+        }
+        .pdf-icon-box {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: #fee2e2;
+            color: #dc2626;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            flex-shrink: 0;
+        }
     </style>
 </head>
 <body>
@@ -112,9 +140,10 @@
 
         <div class="row g-4 align-items-start position-relative" style="z-index: 1;">
             
-            <!-- COLUMNA IZQUIERDA: REQUISITOS -->
+            <!-- COLUMNA IZQUIERDA: REQUISITOS + PDF -->
             <div class="col-lg-5">
-                <div class="bento-card p-4 p-lg-5 h-100">
+                <!-- Tarjeta Requisitos Principales -->
+                <div class="bento-card p-4 p-lg-5">
                     <h3 class="fw-bold text-verde mb-4"><i class="bi bi-clipboard-check me-2"></i>Requisitos Principales</h3>
                     
                     <ul class="list-unstyled req-list text-muted-custom">
@@ -132,6 +161,32 @@
                         <span class="badge bg-light text-dark border px-3 py-2 rounded-pill"><i class="bi bi-slash-circle text-danger me-1"></i> Salas de juegos (Casinos)</span>
                     </div>
                 </div>
+
+                <!-- NUEVO CAMPO PARA VISUALIZAR EL PDF DE REQUISITOS -->
+                <a href="/docs/REQUISITOS%20POSTULACION%20CORRESPONSALES%20DISTRICOL%20AJUSTADA.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="pdf-card p-4 mt-4">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="pdf-icon-box">
+                            <i class="bi bi-file-earmark-pdf-fill"></i>
+                        </div>
+                        <div class="flex-grow-1">
+                            <span class="badge bg-amarillo-suave text-verde px-2 py-1 rounded-pill fw-bold mb-1" style="font-size: 0.7rem;">
+                                Documento Oficial PDF
+                            </span>
+                            <h5 class="fw-bold text-verde mb-1" style="font-size: 1.05rem;">
+                                Requisitos de Postulación
+                            </h5>
+                            <p class="small text-muted-custom mb-2">
+                                Consulta la guía detallada y ajustada para aspirantes a corresponsal.
+                            </p>
+                            <span class="fw-bold text-amarillo small">
+                                Visualizar documento <i class="bi bi-box-arrow-up-right ms-1"></i>
+                            </span>
+                        </div>
+                    </div>
+                </a>
             </div>
 
             <!-- COLUMNA DERECHA: FORMULARIO -->
@@ -196,12 +251,18 @@
                                     </div>
                                 </div>
 
-                                <!-- Autorización de datos -->
+                                <!-- Autorización de datos (ACTUALIZADO) -->
                                 <div class="col-12 mt-4">
-                                    <div class="form-check p-3 bg-light rounded-3 border border-light">
-                                        <input class="form-check-input ms-0 me-2" type="checkbox" id="autorizacion" required>
-                                        <label class="form-check-label small text-muted-custom" for="autorizacion" style="line-height: 1.5;">
-                                            Autorizo el tratamiento de mis datos personales de acuerdo con la Política de Tratamiento de Datos Personales de Districol, para ser contactado y recibir información sobre el proceso de vinculación.
+                                    <div class="p-3 bg-light rounded-3 border border-light d-flex align-items-start gap-2">
+                                        <input class="form-check-input mt-1" type="checkbox" id="autorizacion" required style="flex-shrink: 0;">
+                                        <label class="form-check-label small text-muted-custom" for="autorizacion" style="line-height: 1.55;">
+                                            Autorizo a Corresponsales Districol S.A.S. a tratar mis datos personales conforme a su Política de Tratamiento de Datos Personales, con la finalidad de contactarme y brindarme información sobre el proceso de vinculación. Dicha política podrá ser consultada en el siguiente enlace: 
+                                            <a href="/docs/POL-JUR-001%20POL%C3%8DTICA%20DE%20TRATAMIENTO%20Y%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf" 
+                                               target="_blank" 
+                                               rel="noopener noreferrer" 
+                                               class="fw-bold text-verde text-decoration-underline">
+                                                POL-JUR-001 Política de Tratamiento y Protección de Datos Personales
+                                            </a>.
                                         </label>
                                     </div>
                                 </div>
@@ -276,7 +337,7 @@
         </div>
     </footer>
 
-    <!-- 👇 BOTÓN FLOTANTE DE WHATSAPP (Agregado aquí) -->
+    <!-- Botón flotante de WhatsApp -->
     <a href="https://wa.me/573112281819?text=Hola,%20quiero%20informaci%C3%B3n%20para%20ser%20corresponsal%20de%20Districol"
        class="whatsapp-float"
        target="_blank"
