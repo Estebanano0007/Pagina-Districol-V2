@@ -76,6 +76,82 @@
             object-position: center 25%;
         }
 
+        /* ==== CARRUSEL DE TEXTO PREMIUM (NOSOTROS) ==== */
+        .slide-brand-panel {
+            position: relative;
+            min-height: 460px;
+            border-radius: var(--radio-xl);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding: 3.5rem 3.5rem 4.5rem 3.5rem;
+            background:
+                radial-gradient(circle at 88% 18%, rgba(234, 179, 8, 0.24), transparent 42%),
+                radial-gradient(circle at 12% 88%, rgba(230, 240, 236, 0.12), transparent 45%),
+                radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+                linear-gradient(135deg, #0d2e23 0%, #1a4a38 55%, #235c46 100%);
+            background-size: auto, auto, 24px 24px, auto;
+            color: #ffffff;
+        }
+        @media (max-width: 768px) {
+            .slide-brand-panel {
+                min-height: 430px;
+                padding: 2.5rem 1.5rem 4rem 1.5rem;
+            }
+        }
+
+        /* Ícono gigante decorativo de fondo (marca de agua) */
+        .slide-watermark {
+            position: absolute;
+            right: 3rem;
+            bottom: -1rem;
+            font-size: 15rem;
+            line-height: 1;
+            color: rgba(255, 255, 255, 0.055);
+            pointer-events: none;
+            user-select: none;
+            z-index: 1;
+        }
+        @media (max-width: 768px) {
+            .slide-watermark {
+                font-size: 10rem;
+                right: 1rem;
+                bottom: 0;
+            }
+        }
+
+        .slide-brand-content {
+            position: relative;
+            z-index: 2;
+            max-width: 780px;
+        }
+        .slide-brand-content h2 {
+            font-size: 2.1rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #ffffff;
+        }
+        .slide-brand-text {
+            font-size: 1.05rem;
+            line-height: 1.65;
+            color: rgba(255, 255, 255, 0.88);
+            margin-bottom: 0;
+        }
+        @media (max-width: 768px) {
+            .slide-brand-content h2 {
+                font-size: 1.55rem;
+            }
+            .slide-brand-text {
+                font-size: 0.94rem;
+                line-height: 1.55;
+            }
+        }
+
+        /* Ajuste de indicadores sobre el fondo oscuro */
+        #carouselEcosistema .carousel-indicators {
+            z-index: 5;
+        }
+
         /* ==== TARJETAS DE VALORES COMPACTAS E INTERACTIVAS ==== */
         .valor-card {
             width: 100%;
@@ -217,46 +293,70 @@
         </div>
     </section>
 
-    <!-- Carrusel con fotos reales (2 slides) -->
+    <!-- Carrusel 100% de Texto con Fondo Premium (Empresa B, SAGRILAFT, ISO 27001) -->
     <section class="container pb-5 fade-in-up seccion-decorada">
         <div class="bg-blob" style="width: 320px; height: 320px; background: rgba(234, 179, 8, 0.14); bottom: -80px; left: -120px;"></div>
         <div class="bg-blob" style="width: 360px; height: 360px; background: rgba(26, 74, 56, 0.10); top: -60px; right: -140px;"></div>
 
         <div class="mb-4">
             <h2 class="fw-bold text-verde mb-1">Nosotros</h2>
-            <p class="text-muted-custom mb-0">Conoce las noticias, novedades y el impacto real de Corresponsales Districol S.A.S en las comunidades y comercios de Colombia.</p>
+            <p class="text-muted-custom mb-0">Conoce las noticias, novedades y el impacto real de Corresponsales S.A.S Districol en las comunidades y comercios de Colombia.</p>
         </div>
 
         <div id="carouselEcosistema" class="carousel slide carousel-fade" data-bs-ride="carousel">
             <div class="carousel-inner">
-                <!-- Slide 1 -->
+
+                <!-- Slide 1: Empresa B -->
                 <div class="carousel-item active">
-                    <div class="carousel-img-wrapper">
-                        <img src="/img/foto-corresponsal.jpeg" class="d-block w-100" style="object-position: center 20%;" alt="Corresponsal Districol">
-                        <div class="carousel-overlay"></div>
-                        <div class="carousel-caption">
-                            <div class="caption-content">
-                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Atención Cercana</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Puntos que generan confianza</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Corresponsales comprometidos brindando servicio seguro, ágil y humano a su comunidad.</p>
-                            </div>
+                    <div class="slide-brand-panel">
+                        <i class="bi bi-patch-check-fill slide-watermark"></i>
+                        <div class="slide-brand-content">
+                            <span class="badge bg-amarillo-suave text-verde mb-3 px-3 py-2 rounded-pill fw-bold">
+                                <i class="bi bi-award me-1"></i> Empresa B
+                            </span>
+                            <h2 class="mb-3">Conectamos personas, transformamos realidades.</h2>
+                            <p class="slide-brand-text mb-3">
+                                Decidimos ser Empresa B porque creemos que el éxito empresarial no solo se mide por los resultados económicos, sino también por el impacto positivo que generamos en nuestro entorno. Hacemos de la inclusión financiera una herramienta de transformación social, acercando oportunidades, fortaleciendo comunidades y contribuyendo a la construcción de un futuro más equitativo, inclusivo y sostenible.
+                            </p>
+                            <p class="slide-brand-text fw-bold text-white mb-0">
+                                Elegimos crecer con propósito, porque estamos convencidos de que hacer empresa también es una forma de cambiar el mundo.
+                            </p>
                         </div>
                     </div>
                 </div>
-                <!-- Slide 2 -->
+
+                <!-- Slide 2: SAGRILAFT -->
                 <div class="carousel-item">
-                    <div class="carousel-img-wrapper">
-                        <img src="/img/foto-tienda.jpeg" class="d-block w-100" style="object-position: center 30%;" alt="Tienda de barrio">
-                        <div class="carousel-overlay"></div>
-                        <div class="carousel-caption">
-                            <div class="caption-content">
-                                <span class="badge bg-white text-verde mb-3 px-3 py-2 rounded-pill fw-bold">Comunidad</span>
-                                <h2 class="display-5 fw-bold text-white mb-3">Impulsando el comercio local</h2>
-                                <p class="fs-5 text-white opacity-75 mb-0 d-none d-md-block">Tiendas y establecimientos aliados que fortalecen la economía de sus barrios todos los días.</p>
-                            </div>
+                    <div class="slide-brand-panel">
+                        <i class="bi bi-shield-check slide-watermark"></i>
+                        <div class="slide-brand-content">
+                            <span class="badge bg-amarillo-suave text-verde mb-3 px-3 py-2 rounded-pill fw-bold">
+                                <i class="bi bi-shield-check me-1"></i> SAGRILAFT
+                            </span>
+                            <h2 class="mb-3">Compromiso con la legalidad y la transparencia</h2>
+                            <p class="slide-brand-text mb-0">
+                                Districol S.A.S. está sujeta a la supervisión de la Superintendencia de Sociedades y cuenta con un Sistema de Autocontrol y Gestión del Riesgo Integral de Lavado de Activos y Financiación del Terrorismo (SAGRILAFT), reafirmando su compromiso con la legalidad, la transparencia y el cumplimiento normativo.
+                            </p>
                         </div>
                     </div>
                 </div>
+
+                <!-- Slide 3: ISO 27001 -->
+                <div class="carousel-item">
+                    <div class="slide-brand-panel">
+                        <i class="bi bi-shield-lock-fill slide-watermark"></i>
+                        <div class="slide-brand-content">
+                            <span class="badge bg-amarillo-suave text-verde mb-3 px-3 py-2 rounded-pill fw-bold">
+                                <i class="bi bi-shield-lock me-1"></i> ISO 27001
+                            </span>
+                            <h2 class="mb-3">La seguridad de la información, un compromiso que genera confianza</h2>
+                            <p class="slide-brand-text mb-0">
+                                En Corresponsales Districol estamos avanzando en nuestro proceso de certificación bajo la norma internacional ISO/IEC 27001:2022, convencidos de que la seguridad de la información es uno de los pilares fundamentales de nuestra organización. Fortalecemos continuamente nuestros procesos, tecnología y cultura organizacional para proteger la información, gestionar los riesgos y generar confianza en nuestros corresponsales, aliados estratégicos y demás grupos de interés.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
             </div>
 
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselEcosistema" data-bs-slide="prev">
@@ -268,9 +368,11 @@
                 <span class="visually-hidden">Siguiente</span>
             </button>
 
+            <!-- Indicadores para 3 slides -->
             <div class="carousel-indicators position-absolute bottom-0 mb-3">
                 <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="0" class="active bg-white" aria-current="true" aria-label="Slide 1"></button>
                 <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="1" class="bg-white" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselEcosistema" data-bs-slide-to="2" class="bg-white" aria-label="Slide 3"></button>
             </div>
         </div>
     </section>
@@ -292,7 +394,6 @@
         <div class="position-absolute top-50 start-50 translate-middle bg-warning rounded-circle opacity-25" style="width: 400px; height: 400px; filter: blur(100px); z-index: -1;"></div>
 
         <div class="container position-relative z-1 py-4">
-            <!-- Encabezado solo con badge y título (sin la frase debajo) -->
             <div class="text-center mb-5">
                 <span class="badge bg-white text-verde px-3 py-2 rounded-pill fw-bold mb-3 shadow-sm">
                     <i class="bi bi-compass me-1"></i> Nuestra Esencia
@@ -465,7 +566,7 @@
         </div>
     </section>
 
-    <!-- Footer (sin columna Enlaces y con "Políticas") -->
+    <!-- Footer -->
     <footer class="pt-5 pb-4 mt-5 position-relative" style="z-index: 3;">
         <div class="container mt-4">
             <div class="row g-4">
@@ -486,7 +587,7 @@
                     <h6 class="fw-bold text-amarillo mb-3">Contacto</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
-                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> procesos@districol.com.co</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> (604) 123 4567</li>
                     </ul>
                 </div>
