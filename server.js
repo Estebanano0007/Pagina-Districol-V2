@@ -32,6 +32,11 @@ app.get('/api/usuario', (req, res) => {
     res.json({ nombre: "Esteban Restrepo", rol: "Corresponsal Aliado" });
 });
 
+//  RUTA PARA POLÍTICAS
+app.get('/politicas', (req, res) => {
+    res.sendFile(path.join(__dirname, 'views', 'politicas.html'));
+});
+
 app.listen(PORT, () => {
     console.log(`🚀 Districol V2 (Revolucionaria) corriendo en http://localhost:${PORT}`);
 });

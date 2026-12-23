@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información Legal y Políticas — Corresponsales Districol S.A.S.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/styles.css">
+    
+    <style>
+        body {
+            background-color: #ffffff;
+            background-image:
+                radial-gradient(rgba(13, 46, 35, 0.05) 1px, transparent 1px),
+                radial-gradient(circle at 10% 5%, rgba(26, 74, 56, 0.10) 0%, transparent 35%),
+                radial-gradient(circle at 90% 8%, rgba(234, 179, 8, 0.13) 0%, transparent 32%),
+                radial-gradient(circle at 85% 55%, rgba(26, 74, 56, 0.07) 0%, transparent 40%),
+                radial-gradient(circle at 8% 78%, rgba(234, 179, 8, 0.09) 0%, transparent 40%),
+                radial-gradient(circle at 50% 100%, rgba(26, 74, 56, 0.08) 0%, transparent 45%);
+            background-size: 26px 26px, auto, auto, auto, auto, auto;
+            background-attachment: fixed;
+        }
+
+        .bg-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.55;
+        }
+
+        .seccion-decorada { position: relative; }
+        .seccion-decorada > .container { position: relative; z-index: 1; }
+
+        .bento-card, .aliados-glass {
+            background: linear-gradient(180deg, #ffffff 0%, #fbfdf9 100%);
+        }
+
+        .dark-card {
+            background: linear-gradient(135deg, #0d2e23 0%, #1a4a38 100%);
+            color: #ffffff;
+            border-radius: var(--radio-lg);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 45px -18px rgba(13, 46, 35, 0.45);
+            position: relative;
+            overflow: hidden;
+        }
+        .dark-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 5px;
+            background: linear-gradient(90deg, var(--v2-amarillo), #fde047);
+        }
+        .dark-card h2, .dark-card h3, .dark-card h4, .dark-card h5 { color: #ffffff; }
+        .dark-card p, .dark-card li { color: rgba(255, 255, 255, 0.85); }
+        .dark-card .text-amarillo { color: var(--v2-amarillo) !important; }
+
+        .corp-card {
+            background: #ffffff;
+            border: 1px solid rgba(13, 46, 35, 0.08);
+            border-radius: 20px;
+            padding: 1.35rem 1.5rem;
+            height: 100%;
+            box-shadow: 0 6px 20px -12px rgba(13, 46, 35, 0.12);
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .corp-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(234, 179, 8, 0.45);
+            box-shadow: 0 14px 28px -14px rgba(13, 46, 35, 0.18);
+        }
+        .corp-label {
+            font-size: 0.72rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: #3f7d43;
+            margin-bottom: 0.35rem;
+            display: block;
+        }
+        .corp-value {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: #1f2937;
+            margin-bottom: 0;
+            line-height: 1.4;
+        }
+
+        .gold-bullet-list { list-style: none; padding-left: 0; margin-bottom: 0; }
+        .gold-bullet-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.85rem;
+            color: var(--v2-texto-claro);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        .gold-bullet-list li:last-child { margin-bottom: 0; }
+        .gold-bullet-list li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0.45rem;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--v2-amarillo);
+            box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.22);
+        }
+
+        .btn-dorado {
+            background-color: var(--v2-amarillo);
+            color: #111827;
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 0.65rem 1.35rem;
+            border-radius: 12px;
+            border: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            transition: all 0.25s ease;
+        }
+        .btn-dorado:hover {
+            background-color: var(--v2-amarillo-oscuro);
+            color: #111827;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px -8px rgba(234, 179, 8, 0.55);
+        }
+
+        .step-circle {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #4d8f49;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            box-shadow: 0 6px 14px -6px rgba(77, 143, 73, 0.5);
+        }
+
+        .legal-callout {
+            background: #eef7ed;
+            border-left: 5px solid #4d8f49;
+            border-radius: 12px;
+            padding: 1.15rem 1.4rem;
+            color: #334155;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.75rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #4d8f49;
+            margin-bottom: 0.6rem;
+        }
+        .section-eyebrow .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--v2-amarillo);
+            display: inline-block;
+        }
+
+        .compromiso-tabs .nav-link {
+            border: 1.5px solid rgba(13, 46, 35, 0.10);
+            background: #ffffff;
+            color: var(--v2-verde-principal);
+            font-weight: 700;
+            font-size: 0.9rem;
+            padding: 0.75rem 1.25rem;
+            border-radius: 50px;
+            transition: all 0.25s ease;
+        }
+        .compromiso-tabs .nav-link:hover {
+            border-color: var(--v2-amarillo);
+            background: #fffdf5;
+        }
+        .compromiso-tabs .nav-link.active {
+            background: var(--v2-verde-principal);
+            color: #ffffff;
+            border-color: var(--v2-verde-principal);
+            box-shadow: 0 10px 22px -10px rgba(26, 74, 56, 0.5);
+        }
+
+        .pilar-box {
+            background: #ffffff;
+            border: 1px solid rgba(13, 46, 35, 0.08);
+            border-radius: 16px;
+            padding: 1.25rem;
+            height: 100%;
+            box-shadow: 0 4px 14px -10px rgba(13, 46, 35, 0.12);
+        }
+        .pilar-box h6 {
+            color: var(--v2-verde-principal);
+            font-weight: 800;
+            margin-bottom: 0.4rem;
+        }
+        .pilar-box p {
+            color: var(--v2-texto-claro);
+            font-size: 0.9rem;
+            line-height: 1.55;
+            margin-bottom: 0;
+        }
+
+        .version-tag {
+            font-size: 0.74rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            color: #4d8f49;
+            text-transform: uppercase;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg mt-4 container navbar-custom px-4 py-3">
+        <a class="navbar-brand logo-shimmer d-flex align-items-center" href="/">
+            <img src="/img/logo.png" alt="Districol" class="logo-districol">
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <i class="bi bi-list text-verde fs-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-2">
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/">Nosotros</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/vinculacion">Quiero ser corresponsal</a></li>
+                <li class="nav-item"><a class="nav-link nav-link-custom text-verde" href="/dashboard">Soy Corresponsal</a></li>
+            </ul>
+            <a href="/dashboard" class="btn btn-v2 py-2 px-4 mt-3 mt-lg-0 btn-glow">
+                Soy Corresponsal <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO LEGAL -->
+    <section class="container mt-5 pt-4 mb-5 fade-in-up seccion-decorada">
+        <div class="bg-blob" style="width: 380px; height: 380px; background: rgba(26, 74, 56, 0.14); top: -80px; left: -140px;"></div>
+        <div class="bg-blob" style="width: 300px; height: 300px; background: rgba(234, 179, 8, 0.18); top: 40px; right: -100px;"></div>
+
+        <div class="row align-items-center g-4 position-relative" style="z-index: 1;">
+            <div class="col-lg-7">
+                <div class="section-eyebrow">
+                    <span class="dot"></span> Información legal
+                </div>
+                <h1 class="display-4 fw-bold text-verde lh-sm mb-4" style="letter-spacing: -1px;">
+                    Corresponsales<br>Districol S.A.S.
+                </h1>
+                <p class="fs-5 text-muted-custom mb-0" style="max-width: 640px; line-height: 1.65;">
+                    Esta sección reúne información corporativa, tratamiento de datos personales, derechos de los titulares, canales de atención y compromisos de impacto de Corresponsales Districol S.A.S.
+                </p>
+            </div>
+            <div class="col-lg-5">
+                <div class="dark-card p-4 p-lg-5">
+                    <h4 class="fw-bold mb-3">Responsable del tratamiento</h4>
+                    <p class="mb-0" style="line-height: 1.65; font-size: 0.98rem;">
+                        Corresponsales Districol S.A.S. actúa como responsable del tratamiento de datos personales conforme a la Ley 1581 de 2012, el Decreto 1377 de 2013 y las normas que regulan la materia en Colombia.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DATOS CORPORATIVOS -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row align-items-end mb-4">
+            <div class="col-lg-5">
+                <h2 class="display-6 fw-bold text-verde mb-0">Datos corporativos</h2>
+            </div>
+            <div class="col-lg-7">
+                <p class="text-muted-custom mb-0">
+                    Información de identificación y contacto publicada para que titulares, aliados, operadores corresponsales, proveedores y demás interesados puedan ubicar a la compañía.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-3">
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Razón social</span>
+                    <p class="corp-value">Corresponsales Districol S.A.S.</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">NIT</span>
+                    <p class="corp-value">901.334.391-7</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Tipo societario</span>
+                    <p class="corp-value">Sociedad por Acciones Simplificada</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Domicilio</span>
+                    <p class="corp-value">Medellín, Colombia</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Dirección</span>
+                    <p class="corp-value">Carrera 30 #8 B -25 transversal inferior, oficina 904, Edificio San Esteban</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Correo</span>
+                    <p class="corp-value">juridico@districol.com.co</p>
+                </div>
+            </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Teléfono</span>
+                    <p class="corp-value">+XX X XXXXXXX</p>
+                </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="corp-card">
+                    <span class="corp-label">Actividad</span>
+                    <p class="corp-value">Red y operación de corresponsales bancarios</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROTECCIÓN DE DATOS -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row align-items-end mb-4">
+            <div class="col-lg-5">
+                <h2 class="display-6 fw-bold text-verde mb-0">Protección de datos</h2>
+            </div>
+            <div class="col-lg-7">
+                <p class="text-muted-custom mb-0">
+                    La política aplica a la información personal recolectada en el desarrollo del objeto social de la compañía y en sus relaciones con terceros.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="bento-card p-4 p-lg-5 h-100 d-flex flex-column">
+                    <h3 class="fw-bold text-verde mb-3">Alcance de la política</h3>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.65;">
+                        Districol administra y custodia bases de datos personales de empleados, contratistas, clientes, proveedores, accionistas, operadores corresponsales y representantes legales de personas jurídicas vinculadas.
+                    </p>
+                    <ul class="gold-bullet-list mb-4 flex-grow-1">
+                        <li>Recolección, almacenamiento, uso, circulación, transmisión, transferencia o supresión de información.</li>
+                        <li>Tratamiento de datos recolectados de forma presencial, contractual, telefónica, digital o mediante formularios.</li>
+                        <li>Aplicación de medidas técnicas, humanas y administrativas para proteger la información.</li>
+                    </ul>
+                    <div class="mt-auto">
+                        <a href="/docs/POL-JUR-001 POLÍTICA DE TRATAMIENTO Y PROTECCIÓN DE DATOS PERSONALES.pdf"
+                           target="_blank" rel="noopener noreferrer" class="btn-dorado">
+                            Ver Política de Tratamiento de Datos <i class="bi bi-file-earmark-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="bento-card p-4 p-lg-5 h-100 d-flex flex-column">
+                    <h3 class="fw-bold text-verde mb-3">Principios rectores</h3>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.65;">
+                        El tratamiento de datos se realiza bajo principios de legalidad, finalidad, libertad, veracidad, transparencia, acceso restringido, seguridad, confidencialidad y conservación limitada.
+                    </p>
+                    <ul class="gold-bullet-list mb-4 flex-grow-1">
+                        <li>Los datos son tratados para finalidades definidas, legítimas e informadas.</li>
+                        <li>La autorización del titular se solicita cuando la ley lo exige.</li>
+                        <li>La información personal no pública se maneja con reserva y acceso controlado.</li>
+                    </ul>
+                    <div class="mt-auto">
+                        <a href="#derechos-titulares" class="btn-dorado">
+                            Conocer Derechos del Titular <i class="bi bi-arrow-down-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OTRAS POLÍTICAS -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <h2 class="display-6 fw-bold text-verde mb-4">Otras políticas</h2>
+
+        <div class="row g-3">
+            <div class="col-12">
+                <div class="bento-card p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div>
+                        <h5 class="fw-bold text-verde mb-1">Política de privacidad y protección de la IIP</h5>
+                        <p class="small text-muted-custom mb-0">Lineamientos sobre privacidad y protección de la Información Institucional Privilegiada.</p>
+                    </div>
+                    <a href="/docs/POL-DPE-004 POLÍTICA PRIVACIDAD Y PROTECCIÓN DE LA IIP.pdf"
+                       target="_blank" rel="noopener noreferrer" class="btn-dorado flex-shrink-0">
+                        Ver política en PDF <i class="bi bi-file-earmark-pdf"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <div class="bento-card p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div>
+                        <h5 class="fw-bold text-verde mb-1">Política de gestión y firma de contratos</h5>
+                        <p class="small text-muted-custom mb-0">Procedimientos y controles para la gestión y suscripción de contratos corporativos.</p>
+                    </div>
+                    <a href="/docs/POL-CVC-002 POLÍTICA DE GESTIÓN Y FIRMA DE CONTRATOS.pdf"
+                       target="_blank" rel="noopener noreferrer" class="btn-dorado flex-shrink-0">
+                        Ver política en PDF <i class="bi bi-file-earmark-pdf"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <div class="bento-card p-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                    <div>
+                        <h5 class="fw-bold text-verde mb-1">Política de condiciones mínimas para la instalación de corresponsales bancarios</h5>
+                        <p class="small text-muted-custom mb-0">Requisitos mínimos técnicos, locativos y operativos para puntos corresponsales.</p>
+                    </div>
+                    <a href="/docs/POL-CVC-001 POLÍTICA DE CONDICIONES MÍNIMAS PARA LA INSTALACIÓN DE CORRESPONSALES BANCARIOS.pdf"
+                       target="_blank" rel="noopener noreferrer" class="btn-dorado flex-shrink-0">
+                        Ver política en PDF <i class="bi bi-file-earmark-pdf"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DERECHOS DE LOS TITULARES -->
+    <section id="derechos-titulares" class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row align-items-end mb-4">
+            <div class="col-lg-5">
+                <h2 class="display-6 fw-bold text-verde mb-0">Derechos de los titulares</h2>
+            </div>
+            <div class="col-lg-7">
+                <p class="text-muted-custom mb-0">
+                    Toda persona titular de datos personales puede ejercer sus derechos de manera gratuita ante Corresponsales Districol S.A.S.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <div class="bento-card p-4 h-100">
+                    <div class="step-circle">01</div>
+                    <h5 class="fw-bold text-verde mb-2">Consultar información</h5>
+                    <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                        Solicitar acceso a los datos personales que reposen en las bases administradas por la compañía.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="bento-card p-4 h-100">
+                    <div class="step-circle">02</div>
+                    <h5 class="fw-bold text-verde mb-2">Actualizar o rectificar</h5>
+                    <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                        Pedir la corrección de información parcial, inexacta, incompleta, fraccionada o desactualizada.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="bento-card p-4 h-100">
+                    <div class="step-circle">03</div>
+                    <h5 class="fw-bold text-verde mb-2">Revocar o suprimir</h5>
+                    <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                        Solicitar la revocatoria de la autorización o la supresión de datos cuando proceda legalmente.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="legal-callout">
+            Las consultas se atienden en un término máximo de diez (10) días hábiles contados desde la fecha de radicación. Cuando no sea posible atenderlas en ese plazo, se informará el motivo y la nueva fecha de respuesta conforme a la ley (Artículo 14 de la Ley 1755 de 2015).
+        </div>
+    </section>
+
+    <!-- EMPRESA B: COMPROMISO SOCIOAMBIENTAL -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-5">
+                <div class="dark-card p-4 p-lg-5 h-100 d-flex flex-column justify-content-center">
+                    <span class="badge bg-amarillo-suave text-verde px-3 py-1 rounded-pill fw-bold mb-3 align-self-start" style="font-size: 0.72rem;">
+                        EMPRESA B
+                    </span>
+                    <h2 class="display-6 fw-bold mb-3 lh-sm">Compromiso<br>socioambiental</h2>
+                    <p class="mb-0" style="line-height: 1.65;">
+                        Corresponsales Districol integra consideraciones sociales y ambientales en su gestión empresarial y busca generar valor para sus grupos de interés, la comunidad y el medio ambiente.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="row g-3 h-100">
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100">
+                            <h5 class="fw-bold text-verde mb-2">Propósito</h5>
+                            <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                                Generar valor económico, social y ambiental, integrando el impacto positivo en nuestra forma de hacer empresa.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100">
+                            <h5 class="fw-bold text-verde mb-2">Transparencia</h5>
+                            <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                                Comunicar nuestros compromisos, acciones e impactos de manera clara, promoviendo la confianza y la rendición de cuentas.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100">
+                            <h5 class="fw-bold text-verde mb-2">Grupos de interés</h5>
+                            <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                                Considerar el bienestar de colaboradores, clientes, aliados, comunidades y demás grupos de interés en nuestras decisiones.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="bento-card p-4 h-100">
+                            <h5 class="fw-bold text-verde mb-2">Gobernanza</h5>
+                            <p class="small text-muted-custom mb-0" style="line-height: 1.6;">
+                                Incorporar criterios sociales y ambientales en la toma de decisiones y en los compromisos que orientan nuestra gestión.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPROMISOS E IMPACTO POSITIVO -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row align-items-end mb-4">
+            <div class="col-lg-5">
+                <h2 class="display-6 fw-bold text-verde mb-0">Compromisos e impacto positivo</h2>
+            </div>
+            <div class="col-lg-7">
+                <p class="text-muted-custom mb-0">
+                    Conozca los compromisos que orientan nuestras relaciones, nuestra cultura organizacional y la generación de valor para los grupos de interés.
+                </p>
+            </div>
+        </div>
+
+        <ul class="nav nav-pills compromiso-tabs justify-content-center gap-2 mb-4" id="compromisosTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="tab-jedi" data-bs-toggle="pill" data-bs-target="#pane-jedi" type="button" role="tab">
+                    <i class="bi bi-people-fill me-1"></i> JEDI (Justicia, Equidad, Diversidad e Inclusión)
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab-ddhh" data-bs-toggle="pill" data-bs-target="#pane-ddhh" type="button" role="tab">
+                    <i class="bi bi-hand-thumbs-up-fill me-1"></i> Derechos Humanos y Trabajo
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tab-impacto" data-bs-toggle="pill" data-bs-target="#pane-impacto" type="button" role="tab">
+                    <i class="bi bi-globe-americas me-1"></i> Nuestro Impacto Positivo
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content">
+            <!-- PESTAÑA 1: JEDI -->
+            <div class="tab-pane fade show active" id="pane-jedi" role="tabpanel">
+                <div class="bento-card p-4 p-lg-5">
+                    <h3 class="fw-bold text-verde mb-3">Nuestro compromiso con la Justicia, la Equidad, la Diversidad y la Inclusión</h3>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                        En Corresponsales Districol S.A.S. reconocemos que las personas son fundamentales para el desarrollo sostenible de nuestra organización y de las comunidades con las que nos relacionamos. Por ello, promovemos una cultura basada en la Justicia, la Equidad, la Diversidad y la Inclusión (JEDI), procurando que nuestras relaciones laborales, comerciales y organizacionales estén orientadas por el respeto, la igualdad de oportunidades y la dignidad humana.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Justicia</h6>
+                                <p>Promovemos relaciones basadas en el respeto, la transparencia, la imparcialidad y el trato digno, procurando que nuestras decisiones y actuaciones se desarrollen bajo criterios objetivos y responsables.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Equidad</h6>
+                                <p>Trabajamos para generar condiciones que favorezcan la igualdad de oportunidades, reconociendo que las personas pueden tener diferentes necesidades, circunstancias y contextos.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Diversidad</h6>
+                                <p>Valoramos las diferencias individuales y colectivas como una oportunidad para enriquecer nuestra cultura organizacional. Promovemos ambientes respetuosos de las distintas experiencias, perspectivas, características y formas de pensar.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Inclusión</h6>
+                                <p>Buscamos generar espacios en los que las personas puedan participar, expresarse y desarrollarse en condiciones de respeto y seguridad, previniendo prácticas de exclusión, discriminación, acoso o trato desigual.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold text-verde mb-3">¿Cómo llevamos estos compromisos a la práctica?</h5>
+                    <ul class="gold-bullet-list mb-4">
+                        <li>Promover ambientes de trabajo respetuosos, seguros e inclusivos.</li>
+                        <li>Fomentar la igualdad de oportunidades en nuestros procesos organizacionales.</li>
+                        <li>Prevenir cualquier forma de discriminación, acoso, violencia o trato degradante.</li>
+                        <li>Fortalecer una cultura de respeto por las diferencias.</li>
+                        <li>Promover canales de comunicación y mecanismos para la atención de situaciones que puedan afectar la convivencia y el respeto entre las personas.</li>
+                        <li>Sensibilizar a nuestros colaboradores sobre la importancia de la diversidad, la inclusión, la equidad y el respeto por los derechos humanos.</li>
+                        <li>Procurar que nuestros principios de respeto y trato digno se extiendan a las relaciones con clientes, corresponsales, proveedores, aliados y demás grupos de interés.</li>
+                    </ul>
+
+                    <p class="text-muted-custom mb-0 fst-italic" style="line-height: 1.65;">
+                        En Corresponsales Districol S.A.S. creemos que construir una organización diversa e inclusiva es una responsabilidad permanente. Por ello, continuamos fortaleciendo nuestras prácticas para que cada persona que se relacione con nuestra organización encuentre un entorno basado en el respeto, la dignidad y la igualdad de oportunidades.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 2: DERECHOS HUMANOS -->
+            <div class="tab-pane fade" id="pane-ddhh" role="tabpanel">
+                <div class="bento-card p-4 p-lg-5">
+                    <h3 class="fw-bold text-verde mb-3">Declaración de compromiso con los derechos humanos y los principios fundamentales en el trabajo</h3>
+                    <p class="text-muted-custom mb-3" style="line-height: 1.7;">
+                        En Corresponsales Districol S.A.S. reconocemos el respeto por la dignidad humana como un principio esencial para el desarrollo de nuestras actividades y relaciones con colaboradores, clientes, corresponsales, proveedores, aliados y demás grupos de interés.
+                    </p>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                        Nuestro compromiso se orienta por la legislación colombiana aplicable y toma como referentes los principios internacionalmente reconocidos en materia de derechos humanos y derechos fundamentales en el trabajo, incluyendo la Declaración Universal de los Derechos Humanos y los principios promovidos por la Organización Internacional del Trabajo (OIT).
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Respeto por la dignidad humana</h6>
+                                <p>Reconocemos el valor inherente de cada persona y promovemos relaciones fundamentadas en el respeto, la integridad y el trato digno.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Igualdad y no discriminación</h6>
+                                <p>Promovemos la igualdad de oportunidades y rechazamos cualquier forma de discriminación que resulte contraria a la legislación aplicable y a nuestros principios organizacionales.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Rechazo al trabajo forzoso y al trabajo infantil</h6>
+                                <p>Rechazamos cualquier forma de trabajo forzoso, obligatorio, explotación laboral o trabajo infantil y promovemos el cumplimiento de las disposiciones legales aplicables en estas materias.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Respeto por la libertad de asociación</h6>
+                                <p>Reconocemos y respetamos los derechos de asociación y representación de los trabajadores de conformidad con la legislación colombiana aplicable.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Ambientes de trabajo seguros y saludables</h6>
+                                <p>Promovemos condiciones de trabajo que contribuyan a proteger la seguridad, la salud y el bienestar de nuestros colaboradores, en el marco de nuestro Sistema de Gestión de Seguridad y Salud en el Trabajo.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Prevención del acoso, la violencia y el trato degradante</h6>
+                                <p>Rechazamos cualquier forma de acoso, violencia, intimidación o trato degradante y promovemos mecanismos para prevenir, identificar y gestionar este tipo de situaciones.</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="pilar-box">
+                                <h6>Condiciones laborales justas y responsables</h6>
+                                <p>Procuramos que nuestras relaciones laborales se desarrollen con transparencia, respeto y cumplimiento de las obligaciones laborales y de seguridad social que resulten aplicables.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold text-verde mb-2">Un compromiso que se extiende a nuestras relaciones</h5>
+                    <p class="text-muted-custom mb-3" style="line-height: 1.65;">
+                        Esperamos que nuestros colaboradores, proveedores, contratistas, aliados y demás terceros con los que establecemos relaciones comerciales actúen de manera coherente con el respeto por los derechos humanos y los principios fundamentales en el trabajo.
+                    </p>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.65;">
+                        En consecuencia, promovemos relaciones con terceros basadas en la legalidad, la ética, la integridad y el respeto por las personas, y procuramos identificar y gestionar situaciones que puedan representar riesgos frente a estos principios.
+                    </p>
+
+                    <h5 class="fw-bold text-verde mb-2">Nuestro compromiso</h5>
+                    <p class="text-muted-custom mb-0" style="line-height: 1.65;">
+                        En Corresponsales Districol S.A.S. entendemos que el respeto por los derechos humanos es un compromiso continuo. Por ello, buscamos fortalecer progresivamente nuestros procesos, controles y prácticas organizacionales para prevenir impactos negativos, promover condiciones de trabajo dignas y contribuir a relaciones responsables con nuestros grupos de interés.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PESTAÑA 3: IMPACTO POSITIVO -->
+            <div class="tab-pane fade" id="pane-impacto" role="tabpanel">
+                <div class="bento-card p-4 p-lg-5">
+                    <h3 class="fw-bold text-verde mb-3">Nuestro impacto positivo</h3>
+                    <p class="text-muted-custom mb-3" style="line-height: 1.7;">
+                        En Corresponsales Districol S.A.S. entendemos que el crecimiento empresarial debe estar acompañado de la generación de valor para las personas, las comunidades y los diferentes grupos con los que nos relacionamos.
+                    </p>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                        Nuestro propósito trasciende la prestación de servicios. A través de nuestra operación buscamos contribuir al acceso y acercamiento de servicios financieros, especialmente mediante una red de corresponsales que permite conectar a las personas con soluciones financieras desde sus territorios.
+                    </p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Inclusión y acceso a servicios financieros</h6>
+                                <p>Contribuimos al acercamiento de servicios financieros a diferentes comunidades y territorios a través de la gestión de corresponsales bancarios, facilitando puntos de atención cercanos y accesibles para las personas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Fortalecimiento de pequeños comercios</h6>
+                                <p>La operación de corresponsalía bancaria permite que establecimientos comerciales complementen su actividad económica mediante la prestación de servicios financieros a sus comunidades, fortaleciendo su participación dentro de la dinámica económica local.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Impacto en las comunidades</h6>
+                                <p>Reconocemos el papel que desempeñan los corresponsales bancarios como puntos de conexión entre las comunidades y el sistema financiero. Por ello, buscamos que nuestra gestión contribuya a generar cercanía, acceso y oportunidades en los territorios donde tenemos presencia.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Personas, diversidad e inclusión</h6>
+                                <p>Promovemos una cultura organizacional fundamentada en la Justicia, la Equidad, la Diversidad y la Inclusión (JEDI), el respeto por los derechos humanos, la igualdad de oportunidades y la construcción de ambientes de trabajo respetuosos y seguros.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Trabajo digno y responsable</h6>
+                                <p>Orientamos nuestras relaciones laborales bajo principios de respeto, legalidad y dignidad humana, tomando como referentes los principios fundamentales en el trabajo promovidos por la Organización Internacional del Trabajo (OIT).</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="pilar-box">
+                                <h6>Ética y transparencia</h6>
+                                <p>Promovemos relaciones basadas en la integridad, el cumplimiento, la transparencia y la gestión responsable de los riesgos, procurando que nuestras decisiones sean coherentes con nuestros principios y responsabilidades frente a nuestros grupos de interés.</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="pilar-box">
+                                <h6>Gestión responsable de nuestro impacto</h6>
+                                <p>Reconocemos que generar impacto positivo requiere un proceso permanente de evaluación y mejora. Por ello, buscamos fortalecer progresivamente nuestras prácticas, establecer compromisos, hacer seguimiento a nuestras acciones e identificar oportunidades para incrementar el valor que generamos para nuestros grupos de interés.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5 class="fw-bold text-verde mb-2">Nuestro compromiso</h5>
+                    <p class="text-muted-custom mb-0" style="line-height: 1.65;">
+                        En Districol creemos en una forma de hacer empresa que combine el crecimiento económico con la responsabilidad social y la generación de valor compartido. Continuaremos trabajando para fortalecer nuestro impacto positivo y construir relaciones responsables y sostenibles con nuestros colaboradores, corresponsales, clientes, aliados, proveedores y comunidades.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GESTIÓN AMBIENTAL -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="bento-card p-4 p-lg-5">
+            <span class="section-eyebrow"><span class="dot"></span> Gestión ambiental</span>
+            <h3 class="fw-bold text-verde mb-2">Política de Acción Climática y Gestión Ambiental</h3>
+            <p class="text-muted-custom mb-4" style="max-width: 780px; line-height: 1.65;">
+                Conozca los principios, compromisos y lineamientos de Corresponsales Districol S.A.S. para la acción climática, la protección ambiental y el uso responsable de los recursos naturales.
+            </p>
+            <a href="/docs/POLÍTICA DE ACCIÓN CLIMÁTICA Y GESTIÓN AMBIENTAL.pdf"
+               target="_blank" rel="noopener noreferrer" class="btn-dorado">
+                Ver política en PDF <i class="bi bi-file-earmark-pdf"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- DOCUMENTO PRINCIPAL + CANAL PARA SOLICITUDES -->
+    <section class="container mb-5 pb-4 fade-in-up seccion-decorada">
+        <div class="row g-4 align-items-stretch">
+            <div class="col-lg-8">
+                <div class="bento-card p-4 p-lg-5 h-100 d-flex flex-column">
+                    <span class="section-eyebrow"><span class="dot"></span> Documento principal</span>
+                    <h3 class="fw-bold text-verde mb-3">Política de tratamiento de datos personales</h3>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                        Consulta la política completa para conocer definiciones, finalidades, destinatarios, canales de recolección, transferencia y transmisión de datos, procedimientos de consulta y reclamo, y demás disposiciones aplicables.
+                    </p>
+                    <div class="mt-auto">
+                        <a href="/docs/POL-JUR-001 POLÍTICA DE TRATAMIENTO Y PROTECCIÓN DE DATOS PERSONALES.pdf"
+                           target="_blank" rel="noopener noreferrer" class="btn-dorado">
+                            Ver política en PDF <i class="bi bi-file-earmark-pdf"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="dark-card p-4 p-lg-5 h-100 d-flex flex-column justify-content-center">
+                    <h4 class="fw-bold mb-3">Canal para solicitudes</h4>
+                    <p class="mb-4" style="font-size: 0.94rem; line-height: 1.6;">
+                        Las consultas, peticiones, quejas o reclamos relacionados con datos personales deben dirigirse a Corresponsales Districol S.A.S.
+                    </p>
+                    <ul class="list-unstyled mb-0 d-flex flex-column gap-3" style="font-size: 0.92rem;">
+                        <li class="d-flex align-items-start gap-2">
+                            <i class="bi bi-envelope text-amarillo mt-1"></i>
+                            <span><strong>Correo:</strong> juridico@districol.com.co</span>
+                        </li>
+                        <li class="d-flex align-items-start gap-2">
+                            <i class="bi bi-telephone text-amarillo mt-1"></i>
+                            <span><strong>Teléfono:</strong> +57 322 6938390</span>
+                        </li>
+                        <li class="d-flex align-items-start gap-2">
+                            <i class="bi bi-geo-alt text-amarillo mt-1"></i>
+                            <span><strong>Dirección:</strong> Carrera 30 #8 B -25 transversal inferior, oficina 904, Edificio San Esteban</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEGURIDAD DE LA INFORMACIÓN -->
+    <section class="container mb-5 pb-5 fade-in-up seccion-decorada">
+        <div class="row align-items-end mb-4">
+            <div class="col-lg-5">
+                <h2 class="display-6 fw-bold text-verde mb-0">Seguridad de la información</h2>
+            </div>
+            <div class="col-lg-7">
+                <p class="text-muted-custom mb-0">
+                    Lineamientos institucionales para proteger la información y fortalecer la confianza de colaboradores, corresponsales, entidades financieras, proveedores y demás partes interesadas.
+                </p>
+            </div>
+        </div>
+
+        <div class="bento-card p-4 p-lg-5">
+            <span class="version-tag">POL-SGSI-001 · Versión 001 · 16/07/2026</span>
+            <h3 class="fw-bold text-verde mb-3">Política del Sistema de Gestión de Seguridad de la Información (SGSI) (5.2)</h3>
+            <p class="text-muted-custom mb-3" style="line-height: 1.7;">
+                Corresponsales Districol S.A.S. reconoce la seguridad de la información como un componente estratégico para la sostenibilidad del negocio y la adecuada prestación de los servicios de corresponsalía bancaria. La política establece el compromiso de proteger la confidencialidad, integridad y disponibilidad de la información durante todo su ciclo de vida, mediante un SGSI basado en la gestión de riesgos y alineado con los objetivos de la organización.
+            </p>
+            <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                También promueve una cultura de seguridad, la gestión sistemática de riesgos, la continuidad de los servicios críticos, la atención oportuna de incidentes, la ejecución de auditorías internas, el cumplimiento de requisitos aplicables y la mejora continua. Su cumplimiento es obligatorio para colaboradores, directivos, contratistas, proveedores y terceros con acceso a la información o a los activos de información de la compañía.
+            </p>
+            <a href="/docs/001_POLITICA_DEL_SISTEMA_DE_GESTIÓN_DE_SEGURIDAD_DE_LA_INFORMACIÓN.pdf"
+               target="_blank" rel="noopener noreferrer" class="btn-dorado">
+                Ver Política del SGSI en PDF <i class="bi bi-file-earmark-pdf"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4 mt-5 position-relative" style="z-index: 3;">
+        <div class="container mt-4">
+            <div class="row g-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="fw-bold mb-2">distri<span class="text-amarillo">col</span></h3>
+                    <p class="small opacity-75">Servicios financieros más cerca de ti. Llevamos el ecosistema bancario a tu negocio de forma simple y segura.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h6 class="fw-bold text-amarillo mb-3">Información</h6>
+                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
+                        <li><a href="/" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
+                        <li><a href="#" class="text-decoration-none text-white opacity-75">Cobertura</a></li>
+                        <li><a href="#" class="text-decoration-none text-white opacity-75">Términos y condiciones</a></li>
+                        <li><a href="/politicas" class="text-decoration-none text-white opacity-75">Políticas</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold text-amarillo mb-3">Contacto</h6>
+                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> +57 322 6938390</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/effects.js"></script>
+</body>
+</html>
