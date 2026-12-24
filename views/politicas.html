@@ -208,7 +208,19 @@
         .pilar-box h6 {
             color: var(--v2-verde-principal);
             font-weight: 800;
-            margin-bottom: 0.4rem;
+            margin-bottom: 0.45rem;
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+        }
+        .pilar-box h6::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--v2-amarillo);
+            flex-shrink: 0;
+            box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.22);
         }
         .pilar-box p {
             color: var(--v2-texto-claro);
@@ -318,17 +330,11 @@
             </div>
             <div class="col-12 col-sm-6 col-lg-3">
                 <div class="corp-card">
-                    <span class="corp-label">Dirección</span>
-                    <p class="corp-value">Carrera 30 #8 B -25 transversal inferior, oficina 904, Edificio San Esteban</p>
+                    <span class="corp-label">Correo</span>
+                    <p class="corp-value">XXXXXXXXXX</p>
                 </div>
             </div>
             <div class="col-12 col-sm-6 col-lg-3">
-                <div class="corp-card">
-                    <span class="corp-label">Correo</span>
-                    <p class="corp-value">juridico@districol.com.co</p>
-                </div>
-            </div>
-                <div class="col-12 col-sm-6 col-lg-3">
                 <div class="corp-card">
                     <span class="corp-label">Teléfono</span>
                     <p class="corp-value">+XX X XXXXXXX</p>
@@ -357,42 +363,98 @@
         </div>
 
         <div class="row g-4">
-            <div class="col-lg-6">
-                <div class="bento-card p-4 p-lg-5 h-100 d-flex flex-column">
-                    <h3 class="fw-bold text-verde mb-3">Alcance de la política</h3>
-                    <p class="text-muted-custom mb-4" style="line-height: 1.65;">
-                        Districol administra y custodia bases de datos personales de empleados, contratistas, clientes, proveedores, accionistas, operadores corresponsales y representantes legales de personas jurídicas vinculadas.
+            <!-- Bloque 1: Ámbito de aplicación y destinatarios -->
+            <div class="col-12">
+                <div class="bento-card p-4 p-lg-5">
+                    <h3 class="fw-bold text-verde mb-3">Ámbito de aplicación y destinatarios</h3>
+
+                    <p class="text-muted-custom mb-3" style="line-height: 1.75;">
+                        De acuerdo con la Ley 1581 de 2012, el Decreto 1377 de 2013 y las demás disposiciones que la reglamenten, esta Política aplica a los datos personales de las personas naturales almacenados y registrados en las bases de datos administradas por <strong>CORRESPONSALES DISTRICOL S.A.S</strong> en calidad de Responsable y/o Encargado, recolectados de forma presencial o por cualquier medio tecnológico. Todas las áreas que involucren el Tratamiento de datos personales estarán sometidas a lo dispuesto en esta Política.
                     </p>
-                    <ul class="gold-bullet-list mb-4 flex-grow-1">
-                        <li>Recolección, almacenamiento, uso, circulación, transmisión, transferencia o supresión de información.</li>
-                        <li>Tratamiento de datos recolectados de forma presencial, contractual, telefónica, digital o mediante formularios.</li>
-                        <li>Aplicación de medidas técnicas, humanas y administrativas para proteger la información.</li>
-                    </ul>
-                    <div class="mt-auto">
-                        <a href="/docs/POL-JUR-001 POLÍTICA DE TRATAMIENTO Y PROTECCIÓN DE DATOS PERSONALES.pdf"
-                           target="_blank" rel="noopener noreferrer" class="btn-dorado">
-                            Ver Política de Tratamiento de Datos <i class="bi bi-file-earmark-pdf"></i>
-                        </a>
-                    </div>
+
+                    <p class="text-muted-custom mb-3" style="line-height: 1.75;">
+                        Esta Política aplica a empleados, contratistas, aspirantes en procesos de selección, clientes, proveedores, aliados, accionistas, Operadores Corresponsales como personas naturales y representantes legales de las personas jurídicas vinculadas, así como a aquellas personas interesadas que autoricen y acepten el Tratamiento de sus datos, denominados en forma conjunta como <strong>Titulares</strong>.
+                    </p>
+
+                    <p class="text-muted-custom mb-4" style="line-height: 1.75;">
+                        Durante la ejecución de sus actividades, <strong>CORRESPONSALES DISTRICOL S.A.S</strong> podrá efectuar el Tratamiento de datos personales de forma conjunta con las entidades con las que ha celebrado contratos estratégicos para dar cumplimiento a su objeto social.
+                    </p>
+
+                    <a href="/docs/POL-JUR-001 POLÍTICA DE TRATAMIENTO Y PROTECCIÓN DE DATOS PERSONALES.pdf"
+                       target="_blank" rel="noopener noreferrer" class="btn-dorado">
+                        Ver Política de Tratamiento de Datos <i class="bi bi-file-earmark-pdf"></i>
+                    </a>
                 </div>
             </div>
 
-            <div class="col-lg-6">
-                <div class="bento-card p-4 p-lg-5 h-100 d-flex flex-column">
-                    <h3 class="fw-bold text-verde mb-3">Principios rectores</h3>
-                    <p class="text-muted-custom mb-4" style="line-height: 1.65;">
-                        El tratamiento de datos se realiza bajo principios de legalidad, finalidad, libertad, veracidad, transparencia, acceso restringido, seguridad, confidencialidad y conservación limitada.
+            <!-- Bloque 2: Principios del tratamiento (Cuadrícula 3x3) -->
+            <div class="col-12">
+                <div class="bento-card p-4 p-lg-5">
+                    <h3 class="fw-bold text-verde mb-2">Principios del tratamiento</h3>
+                    <p class="text-muted-custom mb-4" style="line-height: 1.7;">
+                        En el Tratamiento de datos personales, <strong>CORRESPONSALES DISTRICOL S.A.S</strong> aplicará los principios rectores previstos en la Ley 1581 de 2012:
                     </p>
-                    <ul class="gold-bullet-list mb-4 flex-grow-1">
-                        <li>Los datos son tratados para finalidades definidas, legítimas e informadas.</li>
-                        <li>La autorización del titular se solicita cuando la ley lo exige.</li>
-                        <li>La información personal no pública se maneja con reserva y acceso controlado.</li>
-                    </ul>
-                    <div class="mt-auto">
-                        <a href="#derechos-titulares" class="btn-dorado">
-                            Conocer Derechos del Titular <i class="bi bi-arrow-down-circle"></i>
-                        </a>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Legalidad</h6>
+                                <p>El Tratamiento es una actividad reglada que se sujeta a lo dispuesto en la ley y las normas que la desarrollen.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Finalidad</h6>
+                                <p>El Tratamiento obedece a una finalidad legítima, definida, explícita e informada al Titular.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Libertad</h6>
+                                <p>El Tratamiento solo se realiza con el consentimiento previo, expreso e informado del Titular, o por mandato legal o judicial que releve el consentimiento.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Veracidad o calidad</h6>
+                                <p>La información será veraz, completa, exacta, actualizada, comprobable y comprensible.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Transparencia</h6>
+                                <p>Se garantiza al Titular el derecho a obtener información sobre sus datos en cualquier momento y sin restricciones.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Acceso y circulación restringida</h6>
+                                <p>Únicamente las personas autorizadas podrán acceder a la información y su circulación se limita a las finalidades autorizadas.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Seguridad</h6>
+                                <p>Se adoptan las medidas técnicas, humanas y administrativas necesarias para otorgar seguridad a los registros, evitando su adulteración, pérdida, consulta, uso o acceso no autorizado o fraudulento.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Confidencialidad</h6>
+                                <p>Todas las personas que intervengan en el Tratamiento están obligadas a garantizar la reserva de la información, incluso después de finalizada su relación con las labores que comprende el Tratamiento.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4">
+                            <div class="pilar-box">
+                                <h6>Responsabilidad demostrada (accountability)</h6>
+                                <p>CORRESPONSALES DISTRICOL S.A.S implementará medidas apropiadas y efectivas para cumplir con las obligaciones de la normativa de protección de datos y estar en capacidad de demostrarlo ante los Titulares y la SIC.</p>
+                            </div>
+                        </div>
                     </div>
+
+                    <a href="#derechos-titulares" class="btn-dorado">
+                        Conocer Derechos del Titular <i class="bi bi-arrow-down-circle"></i>
+                    </a>
                 </div>
             </div>
         </div>
@@ -488,7 +550,7 @@
         </div>
 
         <div class="legal-callout">
-            Las consultas se atienden en un término máximo de diez (10) días hábiles contados desde la fecha de radicación. Cuando no sea posible atenderlas en ese plazo, se informará el motivo y la nueva fecha de respuesta conforme a la ley (Artículo 14 de la Ley 1755 de 2015).
+            Las consultas se atienden en un término máximo de quince (15) días hábiles contados desde la fecha de radicación. Cuando no sea posible atenderlas en ese plazo, se informará el motivo y la nueva fecha de respuesta conforme a la ley (Artículo 14 de la Ley 1755 de 2015).
         </div>
     </section>
 
@@ -502,7 +564,7 @@
                     </span>
                     <h2 class="display-6 fw-bold mb-3 lh-sm">Compromiso<br>socioambiental</h2>
                     <p class="mb-0" style="line-height: 1.65;">
-                        Corresponsales Districol integra consideraciones sociales y ambientales en su gestión empresarial y busca generar valor para sus grupos de interés, la comunidad y el medio ambiente.
+                        Corresponsales Districol S.A.S. integra consideraciones sociales y ambientales en su gestión empresarial y busca generar valor para sus grupos de interés, la comunidad y el medio ambiente.
                     </p>
                 </div>
             </div>
@@ -759,7 +821,7 @@
 
                     <h5 class="fw-bold text-verde mb-2">Nuestro compromiso</h5>
                     <p class="text-muted-custom mb-0" style="line-height: 1.65;">
-                        En Districol creemos en una forma de hacer empresa que combine el crecimiento económico con la responsabilidad social y la generación de valor compartido. Continuaremos trabajando para fortalecer nuestro impacto positivo y construir relaciones responsables y sostenibles con nuestros colaboradores, corresponsales, clientes, aliados, proveedores y comunidades.
+                        En Corresponsales Districol S.A.S. creemos en una forma de hacer empresa que combine el crecimiento económico con la responsabilidad social y la generación de valor compartido. Continuaremos trabajando para fortalecer nuestro impacto positivo y construir relaciones responsables y sostenibles con nuestros colaboradores, corresponsales, clientes, aliados, proveedores y comunidades.
                     </p>
                 </div>
             </div>
@@ -809,11 +871,11 @@
                     <ul class="list-unstyled mb-0 d-flex flex-column gap-3" style="font-size: 0.92rem;">
                         <li class="d-flex align-items-start gap-2">
                             <i class="bi bi-envelope text-amarillo mt-1"></i>
-                            <span><strong>Correo:</strong> juridico@districol.com.co</span>
+                            <span><strong>Correo:</strong> XXXXXXXXXX</span>
                         </li>
                         <li class="d-flex align-items-start gap-2">
                             <i class="bi bi-telephone text-amarillo mt-1"></i>
-                            <span><strong>Teléfono:</strong> +57 322 6938390</span>
+                            <span><strong>Teléfono:</strong> +XX X XXXXXXX</span>
                         </li>
                         <li class="d-flex align-items-start gap-2">
                             <i class="bi bi-geo-alt text-amarillo mt-1"></i>

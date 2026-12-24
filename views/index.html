@@ -147,6 +147,64 @@
             }
         }
 
+        /* ==== TARJETA DE CERTIFICACIÓN EMPRESA B (SELLO DERECHA) ==== */
+        .bcorp-seal-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 2rem 1.75rem;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 20px 40px -20px rgba(0, 0, 0, 0.55);
+            text-decoration: none;
+            color: #ffffff;
+            transition: transform 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+            height: 100%;
+            min-height: 240px;
+        }
+        .bcorp-seal-card:hover {
+            transform: translateY(-4px);
+            background: rgba(255, 255, 255, 0.10);
+            border-color: rgba(234, 179, 8, 0.65);
+            color: #ffffff;
+        }
+        /* Área de protección generosa alrededor del logo */
+        .bcorp-logo-wrap {
+            padding: 1rem 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+        .bcorp-logo-img {
+            height: 165px;
+            width: auto;
+            max-width: 100%;
+            display: block;
+            object-fit: contain;
+        }
+        @media (max-width: 991px) {
+            .bcorp-seal-card {
+                min-height: 210px;
+                padding: 1.5rem 1.25rem;
+            }
+            .bcorp-logo-img {
+                height: 135px;
+            }
+        }
+        .bcorp-verify-link {
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--v2-amarillo);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
         /* Ajuste de indicadores sobre el fondo oscuro */
         #carouselEcosistema .carousel-indicators {
             z-index: 5;
@@ -309,18 +367,40 @@
                 <!-- Slide 1: Empresa B -->
                 <div class="carousel-item active">
                     <div class="slide-brand-panel">
-                        <i class="bi bi-patch-check-fill slide-watermark"></i>
-                        <div class="slide-brand-content">
-                            <span class="badge bg-amarillo-suave text-verde mb-3 px-3 py-2 rounded-pill fw-bold">
-                                <i class="bi bi-award me-1"></i> Empresa B
-                            </span>
-                            <h2 class="mb-3">Conectamos personas, transformamos realidades.</h2>
-                            <p class="slide-brand-text mb-3">
-                                Decidimos ser Empresa B porque creemos que el éxito empresarial no solo se mide por los resultados económicos, sino también por el impacto positivo que generamos en nuestro entorno. Hacemos de la inclusión financiera una herramienta de transformación social, acercando oportunidades, fortaleciendo comunidades y contribuyendo a la construcción de un futuro más equitativo, inclusivo y sostenible.
-                            </p>
-                            <p class="slide-brand-text fw-bold text-white mb-0">
-                                Elegimos crecer con propósito, porque estamos convencidos de que hacer empresa también es una forma de cambiar el mundo.
-                            </p>
+                        <div class="slide-brand-content w-100" style="max-width: 100%;">
+                            <div class="row align-items-center g-4">
+                                <!-- Columna texto -->
+                                <div class="col-lg-8">
+                                    <span class="badge bg-amarillo-suave text-verde mb-3 px-3 py-2 rounded-pill fw-bold">
+                                        <i class="bi bi-award me-1"></i> Empresa B
+                                    </span>
+                                    <h2 class="mb-3">Conectamos personas, transformamos realidades.</h2>
+                                    <p class="slide-brand-text mb-3">
+                                        Decidimos ser Empresa B porque creemos que el éxito empresarial no solo se mide por los resultados económicos, sino también por el impacto positivo que generamos en nuestro entorno. Hacemos de la inclusión financiera una herramienta de transformación social, acercando oportunidades, fortaleciendo comunidades y contribuyendo a la construcción de un futuro más equitativo, inclusivo y sostenible.
+                                    </p>
+                                    <p class="slide-brand-text fw-bold text-white mb-0">
+                                        Elegimos crecer con propósito, porque estamos convencidos de que hacer empresa también es una forma de cambiar el mundo.
+                                    </p>
+                                </div>
+
+                                <!-- Columna sello logo oficial -->
+                                <div class="col-lg-4">
+                                    <a href="https://www.bcorp.com/" 
+                                       target="_blank" 
+                                       rel="noopener noreferrer" 
+                                       class="bcorp-seal-card"
+                                       aria-label="Empresa B Certificada - Verificar en bcorp.com">
+                                        <div class="bcorp-logo-wrap">
+                                            <img src="/img/logo-empresa-b-white.svg" 
+                                                 alt="Empresa B Certificada" 
+                                                 class="bcorp-logo-img">
+                                        </div>
+                                        <span class="bcorp-verify-link">
+                                            Verificar en bcorp.com <i class="bi bi-box-arrow-up-right"></i>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -335,7 +415,7 @@
                             </span>
                             <h2 class="mb-3">Compromiso con la legalidad y la transparencia</h2>
                             <p class="slide-brand-text mb-0">
-                                Districol S.A.S. está sujeta a la supervisión de la Superintendencia de Sociedades y cuenta con un Sistema de Autocontrol y Gestión del Riesgo Integral de Lavado de Activos y Financiación del Terrorismo (SAGRILAFT), reafirmando su compromiso con la legalidad, la transparencia y el cumplimiento normativo.
+                                Corresponsales Districol S.A.S. está sujeta a la supervisión de la Superintendencia de Sociedades y cuenta con un Sistema de Autocontrol y Gestión del Riesgo Integral de Lavado de Activos y Financiación del Terrorismo (SAGRILAFT), reafirmando su compromiso con la legalidad, la transparencia y el cumplimiento normativo.
                             </p>
                         </div>
                     </div>
@@ -351,7 +431,7 @@
                             </span>
                             <h2 class="mb-3">La seguridad de la información, un compromiso que genera confianza</h2>
                             <p class="slide-brand-text mb-0">
-                                En Corresponsales Districol estamos avanzando en nuestro proceso de certificación bajo la norma internacional ISO/IEC 27001:2022, convencidos de que la seguridad de la información es uno de los pilares fundamentales de nuestra organización. Fortalecemos continuamente nuestros procesos, tecnología y cultura organizacional para proteger la información, gestionar los riesgos y generar confianza en nuestros corresponsales, aliados estratégicos y demás grupos de interés.
+                                En Corresponsales Districol S.A.S. estamos avanzando en nuestro proceso de certificación bajo la norma internacional ISO/IEC 27001:2022, convencidos de que la seguridad de la información es uno de los pilares fundamentales de nuestra organización. Fortalecemos continuamente nuestros procesos, tecnología y cultura organizacional para proteger la información, gestionar los riesgos y generar confianza en nuestros corresponsales, aliados estratégicos y demás grupos de interés.
                             </p>
                         </div>
                     </div>
@@ -588,7 +668,7 @@
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
-                        <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> (604) 123 4567</li>
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> +57 322 6938390</li>
                     </ul>
                 </div>
             </div>
