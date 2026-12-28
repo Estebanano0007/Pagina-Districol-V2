@@ -23,7 +23,6 @@
             background-attachment: fixed;
         }
 
-        /* Manchas decorativas difuminadas */
         .bg-blob {
             position: absolute;
             border-radius: 50%;
@@ -33,13 +32,8 @@
             opacity: 0.55;
         }
 
-        .seccion-decorada {
-            position: relative;
-        }
-        .seccion-decorada > .container {
-            position: relative;
-            z-index: 1;
-        }
+        .seccion-decorada { position: relative; }
+        .seccion-decorada > .container { position: relative; z-index: 1; }
 
         .bento-card, .aliados-glass {
             background: linear-gradient(180deg, #ffffff 0%, #fbfdf9 100%);
@@ -187,7 +181,7 @@
 
                     <hr class="my-4" style="border-color: rgba(13, 46, 35, 0.1);">
 
-                    <!-- PDF DE POSTULACIÓN (Movido aquí) -->
+                    <!-- PDF DE POSTULACIÓN -->
                     <a href="/docs/REQUISITOS%20POSTULACION%20CORRESPONSALES%20DISTRICOL%20AJUSTADA.pdf"
                        target="_blank"
                        rel="noopener noreferrer"
@@ -211,7 +205,7 @@
                     </a>
                 </div>
 
-                <!-- RECUADRO DE NO SE PERMITEN (Movido abajo donde estaba el PDF) -->
+                <!-- RECUADRO DE NO SE PERMITEN -->
                 <div class="bento-card p-4 mt-4">
                     <h5 class="fw-bold text-danger mb-3"><i class="bi bi-x-circle-fill me-2"></i>No se permiten:</h5>
                     <div class="d-flex flex-wrap gap-2">
@@ -283,7 +277,7 @@
                                         <input class="form-check-input mt-1" type="checkbox" id="autorizacion" required style="flex-shrink: 0;">
                                         <label class="form-check-label small text-muted-custom" for="autorizacion" style="line-height: 1.55;">
                                             Autorizo a Corresponsales Districol S.A.S. a tratar mis datos personales conforme a su Política de Tratamiento de Datos Personales, con la finalidad de contactarme y brindarme información sobre el proceso de vinculación. Dicha política podrá ser consultada en el siguiente enlace: 
-                                            <a href="/docs/POL-JUR-001%20POL%C3%8DTICA%20DE%20TRATAMIENTO%20Y%20PROTECCI%C3%93N%20DE%20DATOS%20PERSONALES.pdf" 
+                                            <a href="/docs/POL-JUR-001 POLÍTICA DE TRATAMIENTO Y PROTECCIÓN DE DATOS PERSONALES.pdf" 
                                                target="_blank" 
                                                rel="noopener noreferrer" 
                                                class="fw-bold text-verde text-decoration-underline">
@@ -349,34 +343,28 @@
                     <h3 class="fw-bold mb-2">distri<span class="text-amarillo">col</span></h3>
                     <p class="small opacity-75">Servicios financieros más cerca de ti. Llevamos el ecosistema bancario a tu negocio de forma simple y segura.</p>
                 </div>
-                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
-                    <h6 class="fw-bold mb-3 text-amarillo">Enlaces</h6>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h6 class="fw-bold text-amarillo mb-3">Información</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
-                        <li><a href="/" class="text-decoration-none text-white opacity-75">Nosotros</a></li>
-                        <li><a href="/vinculacion" class="text-decoration-none text-white opacity-75">Quiero ser corresponsal</a></li>
-                        <li><a href="/dashboard" class="text-decoration-none text-white opacity-75">Soy Corresponsal</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3 col-md-4 mb-4 mb-md-0">
-                    <h6 class="fw-bold mb-3 text-amarillo">Información</h6>
-                    <ul class="list-unstyled small opacity-75 d-flex flex-column gap-2">
-                        <li><a href="#" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
+                        <li><a href="/" class="text-decoration-none text-white opacity-75">Sobre nosotros</a></li>
+                        <li><a href="#" class="text-decoration-none text-white opacity-75">Cobertura</a></li>
                         <li><a href="#" class="text-decoration-none text-white opacity-75">Términos y condiciones</a></li>
+                        <li><a href="/politicas" class="text-decoration-none text-white opacity-75">Políticas</a></li>
                     </ul>
                 </div>
-                <div class="col-lg-3 col-md-4">
-                    <h6 class="fw-bold mb-3 text-amarillo">Contacto</h6>
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold text-amarillo mb-3">Contacto</h6>
                     <ul class="list-unstyled small opacity-75 d-flex flex-column gap-3">
                         <li class="d-flex align-items-center gap-2"><i class="bi bi-geo-alt"></i> Medellín, Colombia</li>
-                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> info@districol.com.co</li>
-                        <li class="d-flex align-items-center gap-2"><i class="bi bi-telephone"></i> (604) 123 4567</li>
+                        
+                        <li class="d-flex align-items-center gap-2"><i class="bi bi-envelope"></i> procesos@districol.com.co</li>
                     </ul>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Botón flotante de WhatsApp (Número actualizado a +57 322 6938390) -->
+    <!-- Botón flotante de WhatsApp -->
     <a href="https://wa.me/573226938390?text=Hola,%20quiero%20informaci%C3%B3n%20para%20ser%20corresponsal%20de%20Districol"
        class="whatsapp-float"
        target="_blank"
